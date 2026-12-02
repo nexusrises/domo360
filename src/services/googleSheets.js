@@ -1,6 +1,9 @@
 // Servicio para consultar y formatear datos de lotes desde Google Sheets en tiempo real
 
 const API_URL = import.meta.env.VITE_GOOGLE_SHEETS_API_URL || 'https://script.google.com/macros/s/AKfycbyzQdWdh8QEeoO-277fk7r36k1nAgE7Vi4B5l2yUmQ2CnZEBrrS6Jy2iCXjEWyRXArCfQ/exec';
+const EXTRA_SHEETS_URLS = [
+  'https://script.google.com/macros/s/AKfycbwEGhFDmao5t_CoV6Ybe_xksrAevOJPQRIqevUFD1BT9-yPoNzAhpBKHTBJzqRfLXh-SA/exec', // La Joya de Collasuyo
+];
 
 // Caché en memoria para evitar llamadas redundantes de red
 let cachedLotes = null;
@@ -23,12 +26,27 @@ export async function fetchLotesFromSheets() {
   }
 
   try {
-    const response = await fetch(API_URL);
-    if (!response.ok) {
-      throw new Error(`Error en la consulta a Google Sheets: ${response.statusText}`);
+    const urls = [API_URL, ...EXTRA_SHEETS_URLS].filter(Boolean);
+    const results = await Promise.allSettled(
+      urls.map(async (url) => {
+        const response = await fetch(url);
+        if (!response.ok) {
+          throw new Error(`Error en la consulta a Google Sheets: ${response.statusText}`);
+        }
+        const data = await response.json();
+        return Array.isArray(data) ? data : [];
+      })
+    );
+
+    const merged = results
+      .filter((r) => r.status === 'fulfilled')
+      .flatMap((r) => r.value);
+
+    if (merged.length === 0 && results.every((r) => r.status === 'rejected')) {
+      throw results[0].reason;
     }
-    const data = await response.json();
-    cachedLotes = Array.isArray(data) ? data : [];
+
+    cachedLotes = merged;
     lastFetchTime = Date.now();
     return cachedLotes;
   } catch (error) {

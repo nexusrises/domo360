@@ -367,7 +367,9 @@ export default function Polygon3D({
                 if (onSelect) onSelect(index);
               }}
               style={labelStyle}
-              className={`px-3 py-1.5 rounded-xl border border-white/20 backdrop-blur-md text-center pointer-events-auto cursor-pointer select-none whitespace-nowrap shadow-xl leading-tight ${
+              className={`px-3 py-1.5 rounded-xl border border-white/20 text-center select-none whitespace-nowrap shadow-xl leading-tight ${
+                (isEditor || onSelect) ? 'pointer-events-auto cursor-pointer' : 'pointer-events-none'
+              } ${
                 isSelected ? 'ring-2 ring-amber-400' : ''
               }`}
             >
@@ -387,10 +389,12 @@ export default function Polygon3D({
               e.stopPropagation();
               if (onSelect) onSelect(index);
             }}
-            className={`px-2 py-1 rounded-xl backdrop-blur-md border text-center transition-all duration-200 pointer-events-auto cursor-pointer select-none whitespace-nowrap shadow-xl ${
+            className={`px-2 py-1 rounded-xl border text-center transition-transform duration-200 select-none whitespace-nowrap shadow-xl ${
+              (isEditor || onSelect) ? 'pointer-events-auto cursor-pointer' : 'pointer-events-none'
+            } ${
               isSelected
                 ? 'bg-amber-500 text-slate-950 border-amber-300 scale-110 font-bold'
-                : 'bg-slate-900/85 text-white border-white/20 hover:border-amber-400/50'
+                : 'bg-slate-900/92 text-white border-white/20 hover:border-amber-400/50'
             }`}
           >
             {infoLote?.manzana && infoLote?.lote ? (
@@ -399,6 +403,14 @@ export default function Polygon3D({
                 {infoLote.estado && (
                   <span className="block text-[8px] font-medium mt-0.5" style={{ color: isSelected ? '#000000' : (infoLote.color || '#22c55e') }}>
                     ● {infoLote.estado}
+                  </span>
+                )}
+                {(infoLote.area || infoLote.precio) && (
+                  <span
+                    className="block text-[8.5px] font-bold mt-0.5"
+                    style={{ color: isSelected ? '#0f172a' : '#e2e8f0' }}
+                  >
+                    {[infoLote.area, infoLote.precio].filter(Boolean).join(' · ')}
                   </span>
                 )}
               </div>

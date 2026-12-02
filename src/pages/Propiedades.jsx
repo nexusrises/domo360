@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { propiedades } from '../data/propiedadesData';
 import { fetchLotesFromSheets } from '../services/googleSheets';
+import { renderTituloPropiedad } from '../utils/renderTitulo';
 
 const renderPrecio = (precio) => {
   if (!precio) return null;
@@ -347,7 +348,7 @@ export default function Propiedades() {
 
                     <h3 className="text-slate-900 text-base md:text-lg font-black font-display leading-snug tracking-tight mb-2 flex items-start">
                       <Link to={`/${propiedad.slug}`} className="hover:text-cyan-700 transition-colors duration-200 text-left">
-                        {propiedad.titulo}
+                        {renderTituloPropiedad(propiedad)}
                       </Link>
                     </h3>
 

@@ -33,6 +33,7 @@ import {
 import { tourData } from '../data/tourData';
 import { fetchLotesFromSheets, getColorForEstado } from '../services/googleSheets';
 import Polygon3D from './Polygon3D';
+import { bindZoomSafePointerEvents } from '../utils/canvasEvents';
 
 // Detección y precarga 100% automática de cualquier tour .json en public/tours/
 // Cualquier archivo .json nuevo que agregues a la carpeta se precargará solo en memoria (0ms de latencia).
@@ -702,7 +703,7 @@ function HeadingController({ heading, activeSceneKey, controlsRef }) {
 
   useEffect(() => {
     hasOriented.current = false;
-  }, [activeSceneKey, heading]);
+  }, [activeSceneKey, heading?.x, heading?.y]);
 
   useFrame((state) => {
     const controls = controlsRef?.current || state.controls;
@@ -779,37 +780,52 @@ export default function VirtualTour({
     };
   }, [displayImage]);
 
-  // Precarga ULTRA RÁPIDA y automática de todas las escenas del tour 360 (Three.js TextureLoader + Memoria del Navegador)
-  // Funciona automáticamente para todas las propiedades actuales y las que se agreguen en el futuro
+  const preloadedUrlsRef = useRef(new Set());
+
+  // Precarga escalonada y sin duplicados de las escenas del tour 360 para no saturar la GPU/CPU al rotar
   useEffect(() => {
     if (!scenes || typeof window === 'undefined') return;
 
     const sceneEntries = Object.entries(scenes);
     if (sceneEntries.length === 0) return;
 
-    // Precargar todas las escenas en memoria y en el motor 3D de Three.js
-    sceneEntries.forEach(([_, sc], index) => {
+    const urlsToPreload = [];
+    sceneEntries.forEach(([_, sc]) => {
       if (sc && sc.imagen) {
         const fullUrl = sc.imagen.startsWith('http') || sc.imagen.startsWith('data:')
           ? sc.imagen
           : `${import.meta.env.BASE_URL.replace(/\/$/, "")}${sc.imagen}`;
-
-        // Prioridad inmediata a las primeras escenas, escalonando brevemente las siguientes para no saturar
-        const delay = index === 0 ? 0 : Math.min(index * 150, 800);
-        setTimeout(() => {
-          try {
-            // 1. Precarga en el motor 3D de Three.js para evitar bloqueos de Canvas al navegar
-            useLoader.preload(THREE.TextureLoader, fullUrl);
-
-            // 2. Precarga en la memoria caché del navegador (RAM)
-            const img = new Image();
-            img.src = fullUrl;
-          } catch (e) {
-            // Fallback silencioso
-          }
-        }, delay);
+        if (!preloadedUrlsRef.current.has(fullUrl)) {
+          preloadedUrlsRef.current.add(fullUrl);
+          urlsToPreload.push(fullUrl);
+        }
       }
     });
+
+    if (urlsToPreload.length === 0) return;
+
+    let cancelled = false;
+    let idx = 0;
+    let timerId = null;
+
+    const preloadNext = () => {
+      if (cancelled || idx >= urlsToPreload.length) return;
+      const url = urlsToPreload[idx++];
+      try {
+        useLoader.preload(THREE.TextureLoader, url);
+      } catch (e) {
+        // Fallback silencioso
+      }
+      timerId = setTimeout(preloadNext, 250);
+    };
+
+    // Esperar brevemente a que la escena inicial se asiente antes de precargar las demás
+    timerId = setTimeout(preloadNext, 400);
+
+    return () => {
+      cancelled = true;
+      if (timerId) clearTimeout(timerId);
+    };
   }, [scenes]);
 
 
@@ -1205,13 +1221,15 @@ export default function VirtualTour({
     >
       <Canvas
         camera={{ position: [0, 0, 0.1] }}
-        dpr={[1, 2]}
+        dpr={[1, 1.5]}
+        onCreated={bindZoomSafePointerEvents}
         gl={{
           antialias: true,
+          powerPreference: 'high-performance',
           toneMapping: THREE.ACESFilmicToneMapping,
           toneMappingExposure: 1.05
         }}
-        className={`w-full h-[calc(100%-50px)] md:h-full cursor-grab active:cursor-grabbing transition-all ${
+        className={`w-full h-[calc(100%-50px)] md:h-full cursor-grab active:cursor-grabbing transition-[opacity,filter] ${
           fadeState === 'fading'
             ? 'blur-[5px] opacity-75 duration-280 ease-in-out pointer-events-none'
             : fadeState === 'clearing'
@@ -1220,8 +1238,8 @@ export default function VirtualTour({
         }`}
         style={{ filter: getFilterCss(activeScene?.filtro || filtro, activeScene?.colorSettings) }}
         onPointerDown={() => {
-          setAutoRotateState(false);
-          setShowDragHint(false);
+          if (autoRotateState) setAutoRotateState(false);
+          if (showDragHint) setShowDragHint(false);
         }}
       >
         <Suspense fallback={<LoaderFallback />}>

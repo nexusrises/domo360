@@ -1,99 +1,11 @@
 {
-  "1790122292802_terreno_sh_masallacasapintura_4983": {
-    "nombre": "Terreno SH MasAllaCasaPintura",
-    "imagen": "/tour/terreno_shuancane1/1790122292802_Terreno_SH_MasAllaCasaPintura.webp",
-    "hotspots": [
-      {
-        "tipo": "hotspot",
-        "posicion": [
-          16.98,
-          -10.47,
-          -1.42
-        ],
-        "destino": "1790122303633_terreno2_sh_masallacasapintura_4984",
-        "texto": "TERRENO\nEN VENTA",
-        "opacidad": 1,
-        "escala": 1,
-        "icono": "ArrowDown",
-        "color": "#68f50a",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Syne",
-        "fontSize": 17,
-        "colorTexto": "#d6ff0a"
-      },
-      {
-        "tipo": "hotspot",
-        "posicion": [
-          -0.66,
-          0.86,
-          19.97
-        ],
-        "destino": "_self",
-        "texto": "ALMACEN DE\nPINTURA",
-        "opacidad": 1,
-        "escala": 1,
-        "icono": "Camera",
-        "color": "#0a64f5",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Syne",
-        "colorFondo": "#0b49ad",
-        "fontSize": 18
-      },
-      {
-        "tipo": "poligono",
-        "vertices": [
-          [
-            16.78,
-            -10.63,
-            -2.28
-          ],
-          [
-            16.9,
-            -10.69,
-            0.2
-          ],
-          [
-            14.07,
-            -14.21,
-            -0.2
-          ],
-          [
-            13.87,
-            -13.97,
-            -3.52
-          ]
-        ],
-        "color": "#22c55e",
-        "opacidad": 0.45,
-        "colorBorde": "#fbff00",
-        "grosorBorde": 2,
-        "texto": "Lote 1",
-        "manzana": "A",
-        "lote": "1",
-        "estado": "Disponible",
-        "precio": "",
-        "area": "",
-        "fijo": false,
-        "mostrarEtiqueta": false
-      }
-    ],
+  "1796163021232_dji_20261201103200_0001_d_3087": {
+    "nombre": "DJI 20261201103200 0001 D",
+    "imagen": "/tour/joyacollasuyo/1796163021232_DJI_20261201103200_0001_D.webp",
+    "hotspots": [],
     "heading": {
-      "x": -27,
-      "y": 142
+      "x": 0,
+      "y": 0
     },
     "norteMagnetico": 0,
     "filtro": "normal",
@@ -103,161 +15,15 @@
       "contraste": 100,
       "saturacion": 100,
       "temperatura": 0
-    },
-    "northOffset": 80
+    }
   },
-  "1790122303633_terreno2_sh_masallacasapintura_4984": {
-    "nombre": "Terreno2 SH MasAllaCasaPintura",
-    "imagen": "/tour/terreno_shuancane1/1790122303633_Terreno2_SH_MasAllaCasaPintura.webp",
-    "hotspots": [
-      {
-        "tipo": "hotspot",
-        "posicion": [
-          18.3,
-          1.33,
-          7.96
-        ],
-        "destino": "1790122292802_terreno_sh_masallacasapintura_4983",
-        "texto": "VISTA AEREA\nSALIDA HUANCANE",
-        "opacidad": 1,
-        "escala": 1,
-        "icono": "Camera",
-        "color": "#68f50a",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": false,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat",
-        "fontSize": 13
-      },
-      {
-        "tipo": "poligono",
-        "vertices": [
-          [
-            1.61,
-            -15.83,
-            12.12
-          ],
-          [
-            -14.18,
-            -14.1,
-            0.53
-          ],
-          [
-            -10.99,
-            -15.51,
-            -6.21
-          ],
-          [
-            6.88,
-            -17.82,
-            5.93
-          ]
-        ],
-        "color": "#22c55e",
-        "opacidad": 0.45,
-        "colorBorde": "#e2ff05",
-        "grosorBorde": 4,
-        "texto": "Lote 1",
-        "manzana": "A",
-        "lote": "1",
-        "estado": "Disponible",
-        "precio": "",
-        "area": "",
-        "fijo": false,
-        "mostrarEtiqueta": false
-      },
-      {
-        "tipo": "hotspot",
-        "posicion": [
-          11.53,
-          0.78,
-          -16.33
-        ],
-        "destino": "_self",
-        "texto": "ALMANCE DE\nPINTURA",
-        "opacidad": 1,
-        "escala": 1,
-        "icono": "Camera",
-        "color": "#0a64f5",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Syne",
-        "colorFondo": "#0147b7",
-        "fontSize": 17
-      },
-      {
-        "tipo": "texto",
-        "posicion": [
-          0.06,
-          -3.47,
-          19.7
-        ],
-        "texto": "SALIDA A HUANCANE",
-        "colorTexto": "#ffffff",
-        "colorFondo": "#0f172a",
-        "opacidad": 0.9,
-        "escala": 1.1,
-        "inclinacion": 16,
-        "posicionTipo": "muro",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Poppins",
-        "fontSize": 43,
-        "rotacion": 0,
-        "fondoTransparente": true,
-        "strokeGrosor": 1,
-        "volumen3D": 15,
-        "direccion3D": 145
-      },
-      {
-        "tipo": "texto",
-        "posicion": [
-          17.39,
-          -2.64,
-          -9.52
-        ],
-        "texto": "CIUDAD  DE  JULIACA",
-        "colorTexto": "#ffffff",
-        "colorFondo": "#0f172a",
-        "opacidad": 0.9,
-        "escala": 1,
-        "inclinacion": -16,
-        "posicionTipo": "muro",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat",
-        "fondoTransparente": true,
-        "rotacion": 0,
-        "fontSize": 38,
-        "volumen3D": 13,
-        "strokeGrosor": 3,
-        "colorStroke": "#000000",
-        "colorCanto": "#31323a",
-        "direccion3D": 35
-      }
-    ],
+  "1796163023769_dji_20261201103400_0002_d_3088": {
+    "nombre": "DJI 20261201103400 0002 D",
+    "imagen": "/tour/joyacollasuyo/1796163023769_DJI_20261201103400_0002_D.webp",
+    "hotspots": [],
     "heading": {
-      "x": -36,
-      "y": 104
+      "x": 0,
+      "y": 0
     },
     "norteMagnetico": 0,
     "filtro": "normal",
@@ -267,7 +33,186 @@
       "contraste": 100,
       "saturacion": 100,
       "temperatura": 0
+    }
+  },
+  "1796163026277_dji_20261201103511_0003_d_3089": {
+    "nombre": "DJI 20261201103511 0003 D",
+    "imagen": "/tour/joyacollasuyo/1796163026277_DJI_20261201103511_0003_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
     },
-    "northOffset": 251
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    }
+  },
+  "1796163028858_dji_20261201103626_0004_d_3090": {
+    "nombre": "DJI 20261201103626 0004 D",
+    "imagen": "/tour/joyacollasuyo/1796163028858_DJI_20261201103626_0004_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    }
+  },
+  "1796163031393_dji_20261201103746_0005_d_3091": {
+    "nombre": "DJI 20261201103746 0005 D",
+    "imagen": "/tour/joyacollasuyo/1796163031393_DJI_20261201103746_0005_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    }
+  },
+  "1796163033897_dji_20261201103905_0009_d_3092": {
+    "nombre": "DJI 20261201103905 0009 D",
+    "imagen": "/tour/joyacollasuyo/1796163033897_DJI_20261201103905_0009_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    }
+  },
+  "1796163036453_dji_20261201103906_0006_d_3093": {
+    "nombre": "DJI 20261201103906 0006 D",
+    "imagen": "/tour/joyacollasuyo/1796163036453_DJI_20261201103906_0006_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    }
+  },
+  "1796163038977_dji_20261201104010_0010_d_3094": {
+    "nombre": "DJI 20261201104010 0010 D",
+    "imagen": "/tour/joyacollasuyo/1796163038977_DJI_20261201104010_0010_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    }
+  },
+  "1796163041419_dji_20261201104031_0007_d_3095": {
+    "nombre": "DJI 20261201104031 0007 D",
+    "imagen": "/tour/joyacollasuyo/1796163041419_DJI_20261201104031_0007_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    }
+  },
+  "1796163043932_dji_20261201104141_0011_d_3096": {
+    "nombre": "DJI 20261201104141 0011 D",
+    "imagen": "/tour/joyacollasuyo/1796163043932_DJI_20261201104141_0011_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    }
+  },
+  "1796163046108_dji_20261201104721_0013_d_3097": {
+    "nombre": "portada",
+    "imagen": "/tour/joyacollasuyo/1796163046108_DJI_20261201104721_0013_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "drone_cielo_azul",
+    "colorSettings": {
+      "preset": "drone_cielo_azul",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    }
+  },
+  "1796163048110_dji_20261201105134_0015_d_3098": {
+    "nombre": "DJI 20261201104721 0013 D",
+    "imagen": "/tour/joyacollasuyo/1796163048110_DJI_20261201105134_0015_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    }
   }
 }

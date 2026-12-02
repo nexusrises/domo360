@@ -12,6 +12,7 @@ import {
 import VirtualTour from '../components/VirtualTour';
 import { propiedades } from '../data/propiedadesData';
 import { openSocialApp } from '../utils/deepLink';
+import { renderTituloPropiedad } from '../utils/renderTitulo';
 
 const renderPrecio = (precio) => {
   if (!precio) return null;
@@ -188,7 +189,7 @@ export default function PropiedadDetalle() {
         {/* Cabecera del Proyecto */}
         <div className="text-center md:text-left space-y-2">
           <h1 className="text-3xl md:text-5xl font-black text-slate-900 font-display leading-tight">
-            {propiedad.titulo}
+            {renderTituloPropiedad(propiedad)}
           </h1>
           <p className="text-sm text-slate-600 flex items-center justify-center md:justify-start gap-1 font-medium">
             <MapPin className="w-4 h-4 text-[#008b99]" />

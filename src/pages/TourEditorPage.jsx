@@ -47,6 +47,7 @@ import {
 import Polygon3D from '../components/Polygon3D';
 import { tourData as initialTourData } from '../data/tourData';
 import { fetchLotesFromSheets, getColorForEstado } from '../services/googleSheets';
+import { bindZoomSafePointerEvents } from '../utils/canvasEvents';
 import { useParams } from 'react-router-dom';
 
 // Función para redimensionar y comprimir imágenes 360° en el cliente (WebP alta fidelidad)
@@ -1167,7 +1168,7 @@ export default function TourEditorPage() {
           const scene = cloned[sceneKey];
           if (scene.hotspots && Array.isArray(scene.hotspots)) {
             scene.hotspots = scene.hotspots.map(hs => {
-              if (hs.tipo === 'lote' && hs.manzana && hs.lote) {
+              if ((hs.tipo === 'lote' || hs.tipo === 'poligono') && hs.manzana && hs.lote) {
                 const match = projectLotes.find(l => 
                   l.manzana && l.manzana.toString().trim().toUpperCase() === hs.manzana.toString().trim().toUpperCase() &&
                   l.lote && l.lote.toString().trim() === hs.lote.toString().trim()
@@ -1967,8 +1968,8 @@ export default function TourEditorPage() {
       [field]: value
     };
 
-    // Si es un lote y cambia la manzana o el número de lote, intentar sincronizar con Google Sheets
-    if (updatedHotspot.tipo === 'lote' && (field === 'manzana' || field === 'lote')) {
+    // Si es un lote o polígono y cambia la manzana o el número de lote, intentar sincronizar con Google Sheets
+    if ((updatedHotspot.tipo === 'lote' || updatedHotspot.tipo === 'poligono') && (field === 'manzana' || field === 'lote')) {
       const targetManzana = field === 'manzana' ? value.toUpperCase() : (updatedHotspot.manzana || '');
       const targetLote = field === 'lote' ? value : (updatedHotspot.lote || '');
 
@@ -2363,6 +2364,7 @@ export default function TourEditorPage() {
             <Canvas 
               camera={{ position: [0, 0, 0.1] }}
               dpr={[1, 2]}
+              onCreated={bindZoomSafePointerEvents}
               className="w-full h-full"
               style={{ filter: getFilterCss(activeScene?.filtro, activeScene?.colorSettings) }}
               gl={{ 

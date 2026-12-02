@@ -23,6 +23,7 @@ import {
   PhoneCall
 } from 'lucide-react';
 import { propiedades } from '../data/propiedadesData';
+import { renderTituloPropiedad } from '../utils/renderTitulo';
 
 const renderPrecio = (precio) => {
   if (!precio) return null;
@@ -363,7 +364,7 @@ export default function Home() {
                   OPORTUNIDAD EXCLUSIVA
                 </span>
                 <h3 className="text-xl md:text-2xl font-black font-display leading-snug mb-3 text-slate-900">
-                  {propiedadActual.titulo}
+                  {renderTituloPropiedad(propiedadActual)}
                 </h3>
                 <p className="text-xs md:text-sm leading-relaxed mb-6 font-normal line-clamp-3 text-slate-600">
                   {propiedadActual.descripcionCorta}
