@@ -401,7 +401,7 @@ export default function Polygon3D({
               <div className="text-[10px] font-bold leading-tight">
                 <span>Mz {infoLote.manzana} - Lte {infoLote.lote}</span>
                 {infoLote.estado && (
-                  <span className="block text-[8px] font-medium mt-0.5" style={{ color: isSelected ? '#000000' : (infoLote.color || '#22c55e') }}>
+                  <span className="block text-[8px] font-medium mt-0.5" style={{ color: isSelected ? '#000000' : (fillColor || '#22c55e') }}>
                     ● {infoLote.estado}
                   </span>
                 )}

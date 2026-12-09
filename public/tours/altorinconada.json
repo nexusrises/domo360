@@ -1,0 +1,243 @@
+{
+  "1796739693372_vista_3_3040": {
+    "nombre": "vista panoramica",
+    "imagen": "/tour/altorinconada/1796739693372_vista_3.webp",
+    "hotspots": [
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -18.84,
+          -5.99,
+          -3.03
+        ],
+        "destino": "1796739688605_vista_1_3038",
+        "texto": "TERRENO ",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#33cf07",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 17
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.38,
+          -4.85,
+          0.87
+        ],
+        "destino": "1796739690905_vista_2_3039",
+        "texto": "AREAS VERDES",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#33cf07",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 15
+      }
+    ],
+    "heading": {
+      "x": -41,
+      "y": -99
+    },
+    "norteMagnetico": 0,
+    "filtro": "drone_cielo_azul",
+    "colorSettings": {
+      "preset": "drone_cielo_azul",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    },
+    "northOffset": 29
+  },
+  "1796739688605_vista_1_3038": {
+    "nombre": "Terreno Alto Rinconada",
+    "imagen": "/tour/altorinconada/1796739688605_vista_1.webp",
+    "hotspots": [
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            -15.36,
+            -12.5,
+            2.77
+          ],
+          [
+            -15.38,
+            -12.72,
+            -1.34
+          ],
+          [
+            -5.55,
+            -19.21,
+            -0.31
+          ],
+          [
+            -5.62,
+            -18.53,
+            5
+          ]
+        ],
+        "color": "#f97316",
+        "opacidad": 0.3,
+        "colorBorde": "#fbff00",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": " ",
+        "lote": "1",
+        "estado": "Disponible",
+        "precio": "$ 55,000",
+        "area": "115.5 M2",
+        "fijo": false,
+        "mostrarEtiqueta": true
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.21,
+          -0.04,
+          -5.56
+        ],
+        "destino": "1796739693372_vista_3_3040",
+        "texto": "VISTA PANORAMICA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#3bc002",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 15
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          18.95,
+          0.14,
+          6.4
+        ],
+        "destino": "1796739690905_vista_2_3039",
+        "texto": "AREAS VERDES",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#3bc002",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 15
+      }
+    ],
+    "heading": {
+      "x": -33,
+      "y": -103
+    },
+    "norteMagnetico": 0,
+    "filtro": "drone_cielo_azul",
+    "colorSettings": {
+      "preset": "drone_cielo_azul",
+      "brillo": 95,
+      "contraste": 102,
+      "saturacion": 90,
+      "temperatura": 0
+    },
+    "northOffset": 13
+  },
+  "1796739690905_vista_2_3039": {
+    "nombre": "Areas verdes",
+    "imagen": "/tour/altorinconada/1796739690905_vista_2.webp",
+    "hotspots": [
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -1.82,
+          1.49,
+          19.86
+        ],
+        "destino": "1796739693372_vista_3_3040",
+        "texto": "VISTA PANORAMICA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#1bbc06",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          0.8,
+          -2.08,
+          19.88
+        ],
+        "destino": "1796739688605_vista_1_3038",
+        "texto": "TERRENO",
+        "opacidad": 1,
+        "escala": 0.9,
+        "icono": "Camera",
+        "color": "#1bbc06",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 14
+      }
+    ],
+    "heading": {
+      "x": -34,
+      "y": 97
+    },
+    "norteMagnetico": 0,
+    "filtro": "drone_cielo_azul",
+    "colorSettings": {
+      "preset": "drone_cielo_azul",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    },
+    "northOffset": 114
+  }
+}

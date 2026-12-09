@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, Suspense } from 'react';
+import React, { useState, useEffect, useRef, Suspense, Component } from 'react';
 import { createPortal } from 'react-dom';
 import { Canvas, useLoader, useThree, useFrame } from '@react-three/fiber';
 import { OrbitControls, Html } from '@react-three/drei';
@@ -60,6 +60,38 @@ const getInitialTour = (id) => {
   }
   return BUNDLED_TOURS[id] || (id === 'home' ? tourData : null);
 };
+
+class ViewerErrorBoundary extends Component {
+  constructor(props) {
+    super(props);
+    this.state = { hasError: false };
+  }
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+  componentDidUpdate(prevProps) {
+    if (prevProps.resetKey !== this.props.resetKey && this.state.hasError) {
+      this.setState({ hasError: false });
+    }
+  }
+  render() {
+    if (this.state.hasError) {
+      return (
+        <div className="w-full h-full flex flex-col items-center justify-center bg-slate-950 text-slate-300 p-6 text-center gap-3">
+          <p className="text-sm font-bold text-white">No se pudo cargar la escena 360°</p>
+          <button
+            type="button"
+            onClick={() => this.setState({ hasError: false })}
+            className="px-4 py-2 rounded-xl bg-[#ea580c] text-white text-xs font-bold cursor-pointer hover:bg-[#c2410c] transition"
+          >
+            Reintentar
+          </button>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
 
 // Map of icons for hotspots
 const IconMap = {
@@ -987,6 +1019,10 @@ export default function VirtualTour({
             );
             if (hasCasaImages) isConsistent = false;
           }
+          const hasDeletedPaths = Object.values(parsed).some(scene =>
+            scene.imagen && (scene.imagen.includes('terreno_shuancane') || scene.imagen.includes('colegio_SC') || scene.imagen.includes('RodolfoDiesel'))
+          );
+          if (hasDeletedPaths) isConsistent = false;
 
           if (!isConsistent) {
             localStorage.removeItem(`nexus_tour_data_${tourId}`);
@@ -1219,6 +1255,7 @@ export default function VirtualTour({
           : "w-full h-full relative group/tour transition-all duration-500 overflow-hidden rounded-3xl flex flex-col"
       }
     >
+      <ViewerErrorBoundary resetKey={`${tourId}-${activeSceneKey}-${displayImage}`}>
       <Canvas
         camera={{ position: [0, 0, 0.1] }}
         dpr={[1, 1.5]}
@@ -1345,6 +1382,7 @@ export default function VirtualTour({
         <HeadingController heading={activeScene.heading} activeSceneKey={activeSceneKey} controlsRef={orbitRef} />
         <CompassController controlsRef={orbitRef} compassRef={compassRef} northOffset={activeScene.northOffset || 0} />
       </Canvas>
+      </ViewerErrorBoundary>
 
       {/* Velo Cinematográfico Suave de Disolvencia Cruzada (Sin pantallazo negro ni cortes) */}
       <div

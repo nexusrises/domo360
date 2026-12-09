@@ -76,7 +76,7 @@ export function getColorForEstado(estado) {
   if (estadoLimpio.includes('reservado')) {
     return '#eab308'; // Amarillo
   }
-  if (estadoLimpio === 'financiado') {
+  if (estadoLimpio === 'financiado' || estadoLimpio.includes('separado')) {
     return '#f97316'; // Naranja
   }
   if (estadoLimpio === 'vendido') {
