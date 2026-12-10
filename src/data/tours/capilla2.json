@@ -55,9 +55,9 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -19.67,
-          -1.86,
-          -3.13
+          -19.69,
+          -2.51,
+          -2.45
         ],
         "destino": "1794369742288_dji_20261105104357_0023_d_5842",
         "texto": "UBICACIÓN \nDEL LOTE",
@@ -137,6 +137,30 @@
         "escala": 1,
         "icono": "ArrowDown",
         "color": "#cf8607",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 15
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.86,
+          1.86,
+          1.4
+        ],
+        "destino": "_self",
+        "texto": "PROYECTO  LA JOYA DE \nCOLLASUYO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -272,6 +296,30 @@
         ],
         "destino": "_self",
         "texto": "HOSPITAL\n\" EsSALUD \" ",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.42,
+          -0.08,
+          -4.8
+        ],
+        "destino": "_self",
+        "texto": "PROYECTO  LA JOYA DE \nCOLLASUYO",
         "opacidad": 1,
         "escala": 1,
         "icono": "ArrowDown",
@@ -451,8 +499,8 @@
       }
     ],
     "heading": {
-      "x": -57,
-      "y": 180
+      "x": -61,
+      "y": -135
     },
     "norteMagnetico": 0,
     "filtro": "drone_cielo_azul",

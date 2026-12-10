@@ -1,7 +1,7 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
 
-const GA_MEASUREMENT_ID = 'G-7KPD6NG742';
+const GA_MEASUREMENT_ID = 'G-7KPB6NG742';
 
 /**
  * Componente que rastrea de forma automática el cambio de rutas (páginas y propiedades)
@@ -9,8 +9,15 @@ const GA_MEASUREMENT_ID = 'G-7KPD6NG742';
  */
 export default function AnalyticsTracker() {
   const location = useLocation();
+  const isFirstRender = useRef(true);
 
   useEffect(() => {
+    // El primer page_view ya lo envía gtag('config') en index.html
+    if (isFirstRender.current) {
+      isFirstRender.current = false;
+      return;
+    }
+
     if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
       window.gtag('config', GA_MEASUREMENT_ID, {
         page_path: location.pathname + location.search,

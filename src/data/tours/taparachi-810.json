@@ -77,7 +77,8 @@
         "negrita": false,
         "cursiva": false,
         "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
+        "fuente": "Montserrat",
+        "fontSize": 13
       },
       {
         "tipo": "texto",
@@ -107,9 +108,9 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          12.23,
-          1.06,
-          -15.79
+          10.79,
+          0.87,
+          -16.82
         ],
         "destino": "_self",
         "texto": "EL BOSQUE",
@@ -131,9 +132,9 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          17.57,
-          0.76,
-          -9.53
+          16.56,
+          1.39,
+          -11.13
         ],
         "destino": "_self",
         "texto": "CERRITO ALEGRE",

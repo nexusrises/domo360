@@ -132,6 +132,79 @@
         "area": "",
         "fijo": false,
         "mostrarEtiqueta": false
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.07,
+          0.74,
+          5.97
+        ],
+        "destino": "1796739693372_vista_3_3040",
+        "texto": "AREAS VERDES",
+        "opacidad": 1,
+        "escala": 0.9,
+        "icono": "Camera",
+        "color": "#3ec007",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          17.33,
+          -1.72,
+          9.84
+        ],
+        "destino": "1796739693372_vista_3_3040",
+        "texto": "VISTA PANORAMICA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#3ec007",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 14
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -18.02,
+          8.21,
+          2.8
+        ],
+        "texto": "CRISTO BLANCO",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true,
+        "volumen3D": 5,
+        "fontSize": 22
       }
     ],
     "heading": {
@@ -156,14 +229,37 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          1.99,
-          -5.89,
-          19.01
+          -2.81,
+          0.48,
+          19.8
         ],
         "destino": "1796739693372_vista_3_3040",
         "texto": "VISTA PANORAMICA",
         "opacidad": 1,
         "escala": 1,
+        "icono": "Camera",
+        "color": "#33c809",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat"
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          0.73,
+          -2.33,
+          19.85
+        ],
+        "destino": "1796739688605_vista_1_3038",
+        "texto": "UBICACION DEL\nTERRENO\n",
+        "opacidad": 1,
+        "escala": 0.9,
         "icono": "Camera",
         "color": "#33c809",
         "inclinacion": 0,
