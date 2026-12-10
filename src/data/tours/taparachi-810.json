@@ -1,0 +1,398 @@
+{
+  "1796907266082_imagen_2_9691": {
+    "nombre": "VISTA PANORAMICA",
+    "imagen": "/tour/taparachi-810/1796907266082_imagen_2.webp",
+    "hotspots": [
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            9.72,
+            -17.22,
+            -3.01
+          ],
+          [
+            5.91,
+            -16.66,
+            9.35
+          ],
+          [
+            -2.21,
+            -18.29,
+            7.78
+          ],
+          [
+            -3.19,
+            -18.87,
+            5.8
+          ],
+          [
+            3.03,
+            -13.4,
+            -14.53
+          ],
+          [
+            6.34,
+            -13.36,
+            -13.47
+          ],
+          [
+            5.32,
+            -18.67,
+            -4.82
+          ]
+        ],
+        "color": "#ef4444",
+        "opacidad": 0.35,
+        "colorBorde": "#dfef01",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "A",
+        "lote": "1",
+        "estado": "Disponible",
+        "precio": "$ 310,000",
+        "area": "810 m°",
+        "fijo": false,
+        "mostrarRelleno": true,
+        "mostrarEtiqueta": false
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          3.45,
+          -19.64,
+          -1.55
+        ],
+        "destino": "1796907263833_imagen_1_9690",
+        "texto": "$ 310 Mil    -  810 m²\n",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#2fb80a",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat"
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          12.89,
+          -7,
+          -13.59
+        ],
+        "texto": "AREA VERDE",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 30,
+        "fondoTransparente": true,
+        "volumen3D": 7
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          12.23,
+          1.06,
+          -15.79
+        ],
+        "destino": "_self",
+        "texto": "EL BOSQUE",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 19
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          17.57,
+          0.76,
+          -9.53
+        ],
+        "destino": "_self",
+        "texto": "CERRITO ALEGRE",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 17
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          1.74,
+          0.77,
+          19.91
+        ],
+        "destino": "_self",
+        "texto": "CENTRO DE LA CIUDAD\nJULIACA",
+        "opacidad": 1,
+        "escala": 0.8,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fondoTransparente": true,
+        "fontSize": 25,
+        "colorTexto": "#0d4cc9"
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -17.99,
+          0.95,
+          -8.69
+        ],
+        "texto": "AVENIDA PRINCIPAL A LA SALIDA PUNO",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true,
+        "fontSize": 28,
+        "volumen3D": 3
+      }
+    ],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "drone_cielo_azul",
+    "colorSettings": {
+      "preset": "drone_cielo_azul",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    },
+    "northOffset": 217
+  },
+  "1796907263833_imagen_1_9690": {
+    "nombre": "TERRENO",
+    "imagen": "/tour/taparachi-810/1796907263833_imagen_1.webp",
+    "hotspots": [],
+    "heading": {
+      "x": -39,
+      "y": -150
+    },
+    "norteMagnetico": 0,
+    "filtro": "drone_cielo_azul",
+    "colorSettings": {
+      "preset": "drone_cielo_azul",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    },
+    "northOffset": 137
+  },
+  "1796907268297_imagen_3_9692": {
+    "nombre": "ACCESOS",
+    "imagen": "/tour/taparachi-810/1796907268297_imagen_3.webp",
+    "hotspots": [
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -11.54,
+          -4.48,
+          -15.71
+        ],
+        "destino": "1796907266082_imagen_2_9691",
+        "texto": "TERRENO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#4ac408",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 13
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -12.44,
+          -13.48,
+          7.97
+        ],
+        "texto": "RUTA DE LA \"MICRO NARANJA\"",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.6,
+        "inclinacion": -100,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 18,
+        "fondoTransparente": true,
+        "volumen3D": 3
+      }
+    ],
+    "heading": {
+      "x": -18,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "drone_cielo_azul",
+    "colorSettings": {
+      "preset": "drone_cielo_azul",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    },
+    "northOffset": 330
+  },
+  "1796907313162_calle_1_9268": {
+    "nombre": "VISTA 1",
+    "imagen": "/tour/taparachi-810/1796907313162_calle_1.webp",
+    "hotspots": [
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -12.78,
+          9.71,
+          11.93
+        ],
+        "destino": "1796907266082_imagen_2_9691",
+        "texto": "VISTA PANORAMICA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#68da0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 12
+      }
+    ],
+    "heading": {
+      "x": -8,
+      "y": 118
+    },
+    "norteMagnetico": 0,
+    "filtro": "drone_cielo_azul",
+    "colorSettings": {
+      "preset": "drone_cielo_azul",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 88,
+      "temperatura": 0
+    },
+    "northOffset": 40
+  },
+  "1796907315149_calle_2_9269": {
+    "nombre": "2do PARADERO",
+    "imagen": "/tour/taparachi-810/1796907315149_calle_2.webp",
+    "hotspots": [
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.34,
+          2.26,
+          4.56
+        ],
+        "destino": "1796907266082_imagen_2_9691",
+        "texto": "TERRENO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#46d00b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 14
+      }
+    ],
+    "heading": {
+      "x": -10,
+      "y": 127
+    },
+    "norteMagnetico": 0,
+    "filtro": "drone_cielo_azul",
+    "colorSettings": {
+      "preset": "drone_cielo_azul",
+      "brillo": 95,
+      "contraste": 98,
+      "saturacion": 75,
+      "temperatura": 0
+    },
+    "northOffset": 39
+  }
+}

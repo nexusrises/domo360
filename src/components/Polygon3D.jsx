@@ -107,7 +107,7 @@ function createPolygonGeometry(vertices3D) {
 /**
  * Componente interactivo para polígonos y líneas 3D sobre la esfera
  */
-export default function Polygon3D({
+function Polygon3D({
   vertices = [],
   color = '#22c55e',
   opacidad = 0.45,
@@ -521,3 +521,5 @@ export default function Polygon3D({
     </group>
   );
 }
+
+export default React.memo(Polygon3D);

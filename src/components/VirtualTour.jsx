@@ -1019,6 +1019,12 @@ export default function VirtualTour({
             );
             if (hasCasaImages) isConsistent = false;
           }
+          if (tourId === 'altorinconada') {
+            const hasTaparachiImages = Object.values(parsed).some(scene =>
+              scene.imagen && scene.imagen.includes('taparachi-810')
+            );
+            if (hasTaparachiImages) isConsistent = false;
+          }
           const hasDeletedPaths = Object.values(parsed).some(scene =>
             scene.imagen && (scene.imagen.includes('terreno_shuancane') || scene.imagen.includes('colegio_SC') || scene.imagen.includes('RodolfoDiesel'))
           );
@@ -1258,7 +1264,7 @@ export default function VirtualTour({
       <ViewerErrorBoundary resetKey={`${tourId}-${activeSceneKey}-${displayImage}`}>
       <Canvas
         camera={{ position: [0, 0, 0.1] }}
-        dpr={[1, 1.5]}
+        dpr={[1, 1.25]}
         onCreated={bindZoomSafePointerEvents}
         gl={{
           antialias: true,
@@ -1371,9 +1377,9 @@ export default function VirtualTour({
           ref={orbitRef}
           enableZoom={false}
           enablePan={false}
-          rotateSpeed={-0.22}
+          rotateSpeed={-0.30}
           enableDamping={true}
-          dampingFactor={0.08}
+          dampingFactor={0.12}
           autoRotate={autoRotateState}
           autoRotateSpeed={-0.3}
           enabled={isInteractive}

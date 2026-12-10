@@ -1198,7 +1198,7 @@ export default function TourEditorPage() {
             .replace(/\/descargas_kuula\//g, '/tour/')
             .replace(/\.(jpg|jpeg|png)(["'?])/gi, '.webp$2');
 
-          if (cleanedSaved.includes('sc_colegio')) {
+          if (cleanedSaved.includes('sc_colegio') || (tourId === 'altorinconada' && cleanedSaved.includes('taparachi-810'))) {
             localStorage.removeItem(`nexus_tour_data_${tourId}`);
           } else {
             const parsed = JSON.parse(cleanedSaved);
