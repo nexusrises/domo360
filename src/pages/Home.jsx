@@ -23,6 +23,7 @@ import {
   PhoneCall
 } from 'lucide-react';
 import { propiedades } from '../data/propiedadesData';
+import BuyerFaqSection from '../components/BuyerFaqSection';
 import { renderTituloPropiedad } from '../utils/renderTitulo';
 
 const renderPrecio = (precio) => {
@@ -58,7 +59,7 @@ export default function Home() {
   const [isFading, setIsFading] = useState(false);
 
   useEffect(() => {
-    document.title = "Nexus Tour 360° | Tours Virtuales 360°, Lotes y Propiedades en Juliaca y Sur del Perú";
+    document.title = "Terrenos y Casas en Venta en Juliaca con Tour 360° | Nexus Tour 360°";
     localStorage.setItem('domo360_theme', 'light');
     window.dispatchEvent(new CustomEvent('theme-change', { detail: 'light' }));
   }, []);
@@ -173,7 +174,7 @@ export default function Home() {
             style={{ textWrap: 'balance' }}
             className="text-3xl sm:text-5xl md:text-6xl font-black leading-[1.12] mb-5 tracking-tight font-display text-slate-900"
           >
-            Encuentra tu propiedad con<br />
+            Terrenos y Casas en Juliaca con<br />
             <span
               className={`text-gradient-rise inline-block transition-all duration-300 transform ${isFading
                 ? 'opacity-0 -translate-y-2 scale-95'
@@ -755,6 +756,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* 5.5 PREGUNTAS FRECUENTES DE COMPRADORES EN JULIACA (Visible + SEO FAQPage) */}
+      <BuyerFaqSection />
 
       {/* 6. BANNER DE CAPTACIÓN DUAL: PROPIETARIOS Y EMPRESAS */}
       <section className="w-full max-w-6xl mx-auto px-3 sm:px-6 py-6 pb-20 relative z-10">

@@ -30,6 +30,30 @@
       {
         "tipo": "hotspot",
         "posicion": [
+          -19.87,
+          0.62,
+          2.16
+        ],
+        "destino": "_self",
+        "texto": "UPeU - CHULLUNQUIANY",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
           7.98,
           -0.56,
           18.33
@@ -54,14 +78,38 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          19.95,
-          -1.35,
-          0.57
+          18.64,
+          -7.2,
+          0.88
         ],
         "destino": "1796163038977_dji_20261201104010_0010_d",
         "texto": "VISTA DEL PROYECTO",
         "opacidad": 1,
         "escala": 1,
+        "icono": "Camera",
+        "color": "#54c10b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.95,
+          -1.23,
+          0.67
+        ],
+        "destino": "1796875716283_dji_20261207102633_0012_d_5583",
+        "texto": "FINAL DEL PROYECTO",
+        "opacidad": 1,
+        "escala": 0.9,
         "icono": "Camera",
         "color": "#54c10b",
         "inclinacion": 0,
@@ -171,12 +219,36 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -2.13,
-          1.82,
-          19.8
+          -2.26,
+          0.86,
+          19.85
         ],
         "destino": "_self",
         "texto": "PRADERAS DEL INKA",
+        "opacidad": 1,
+        "escala": 0.7,
+        "icono": "ArrowDown",
+        "color": "#f8ad0d",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 18
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          18.36,
+          0.56,
+          7.92
+        ],
+        "destino": "_self",
+        "texto": "UPeU - CHULLUNQUIANY",
         "opacidad": 1,
         "escala": 0.7,
         "icono": "ArrowDown",
@@ -565,9 +637,33 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -10.37,
-          3.38,
-          16.77
+          -10.26,
+          0.07,
+          17.17
+        ],
+        "destino": "1796875716283_dji_20261207102633_0012_d_5583",
+        "texto": "FINAL DEL PROYECTO",
+        "opacidad": 1,
+        "escala": 0.7,
+        "icono": "Camera",
+        "color": "#48ca02",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 16
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -10.7,
+          3.7,
+          16.49
         ],
         "destino": "1796163038977_dji_20261201104010_0010_d",
         "texto": "VISTA DEL PROYECTO",
@@ -589,9 +685,9 @@
       {
         "tipo": "texto",
         "posicion": [
-          -0.09,
-          -18.94,
-          -6.43
+          0.01,
+          -19.73,
+          -3.29
         ],
         "texto": "PROYECTO DE PISTA AFIRMADA \"CONCRETO\"",
         "colorTexto": "#ffffff",
@@ -602,7 +698,7 @@
         "posicionTipo": "piso",
         "escalaZoom": false,
         "sombra": true,
-        "fijo": true,
+        "fijo": false,
         "negrita": false,
         "cursiva": false,
         "mostrarTextoSiempre": true,
@@ -610,6 +706,30 @@
         "fontSize": 45,
         "fondoTransparente": true,
         "volumen3D": 9
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          7.18,
+          1.19,
+          -18.63
+        ],
+        "destino": "_self",
+        "texto": "UPeU - CHULLUNQUIANY",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 13
       }
     ],
     "heading": {
@@ -1217,9 +1337,9 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          19.5,
-          -4.38,
-          -0.79
+          19.45,
+          -4.5,
+          -1.2
         ],
         "destino": "1796163021232_dji_20261201103200_0001_d",
         "texto": "ENTRADA",
@@ -1515,6 +1635,78 @@
         "mostrarTextoSiempre": true,
         "fuente": "Poppins",
         "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -3.96,
+          -0.82,
+          -19.59
+        ],
+        "destino": "1796875713984_dji_20261207101732_0006_d_5582",
+        "texto": "URB. COLLASUYO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#53c507",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          7.83,
+          0.57,
+          18.39
+        ],
+        "destino": "_self",
+        "texto": "PRADERAS DEL INKA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#c59c07",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.7,
+          0.87,
+          -3.34
+        ],
+        "destino": "_self",
+        "texto": "UPeU - CHULLUNQUIANY",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#c59c07",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 14
       }
     ],
     "heading": {
@@ -1527,6 +1719,207 @@
       "preset": "drone_cielo_azul"
     },
     "northOffset": 124
+  },
+  "1796875716283_dji_20261207102633_0012_d_5583": {
+    "nombre": "FINAL DEL PROYECTO",
+    "imagen": "/tour/joyacollasuyo/1796875716283_DJI_20261207102633_0012_D.webp",
+    "hotspots": [
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -6.94,
+          0.6,
+          -18.75
+        ],
+        "destino": "_self",
+        "texto": "PRADERAS DEL INKA",
+        "opacidad": 1,
+        "escala": 0.7,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -7.33,
+          0.97,
+          18.58
+        ],
+        "destino": "1796875713984_dji_20261207101732_0006_d_5582",
+        "texto": "URB. COLLASUYO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#2bb904",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.71,
+          -0.21,
+          -3.38
+        ],
+        "destino": "1796163021232_dji_20261201103200_0001_d",
+        "texto": "ENTRADA",
+        "opacidad": 1,
+        "escala": 0.8,
+        "icono": "Camera",
+        "color": "#2bb904",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.5,
+          3.17,
+          -3.09
+        ],
+        "destino": "1796163038977_dji_20261201104010_0010_d",
+        "texto": "VISTA DEL PROYECTO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#2bb904",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Poppins",
+        "fontSize": 14
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            -19.84,
+            -1.38,
+            -2.07
+          ],
+          [
+            -19.73,
+            -1.25,
+            -3.06
+          ],
+          [
+            -16.55,
+            -11.11,
+            1.63
+          ],
+          [
+            -15.87,
+            -9.64,
+            7.44
+          ]
+        ],
+        "color": "#3b82f6",
+        "opacidad": 0.45,
+        "colorBorde": "#dd1313",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "",
+        "lote": "",
+        "estado": "Disponible",
+        "precio": "",
+        "area": "",
+        "fijo": false,
+        "mostrarEtiqueta": false,
+        "mostrarRelleno": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            -19.59,
+            -1.21,
+            -3.83
+          ],
+          [
+            -19.29,
+            -1.27,
+            -5.12
+          ],
+          [
+            -11.82,
+            -6.93,
+            -14.57
+          ],
+          [
+            -15.07,
+            -8.53,
+            -10.01
+          ],
+          [
+            -9.37,
+            -12.96,
+            -12.01
+          ],
+          [
+            -12.06,
+            -15.69,
+            -2.85
+          ]
+        ],
+        "color": "#ef4444",
+        "opacidad": 0.45,
+        "colorBorde": "#bcda2b",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "",
+        "lote": "1",
+        "estado": "Disponible",
+        "precio": "",
+        "area": "",
+        "fijo": false,
+        "mostrarEtiqueta": false
+      }
+    ],
+    "heading": {
+      "x": -19,
+      "y": 54
+    },
+    "norteMagnetico": 0,
+    "filtro": "drone_cielo_azul",
+    "colorSettings": {
+      "preset": "drone_cielo_azul",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    },
+    "northOffset": 267
   },
   "1796163023769_dji_20261201103400_0002_d": {
     "nombre": "Mz a1 - b",
@@ -5491,182 +5884,5 @@
       "preset": "drone_cielo_azul"
     },
     "northOffset": 121
-  },
-  "1796875716283_dji_20261207102633_0012_d_5583": {
-    "nombre": "FINAL DEL PROYECTO",
-    "imagen": "/tour/joyacollasuyo/1796875716283_DJI_20261207102633_0012_D.webp",
-    "hotspots": [
-      {
-        "tipo": "hotspot",
-        "posicion": [
-          -6.94,
-          0.6,
-          -18.75
-        ],
-        "destino": "_self",
-        "texto": "PRADERAS DEL INKA",
-        "opacidad": 1,
-        "escala": 0.7,
-        "icono": "ArrowDown",
-        "color": "#f59e0b",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": false,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat",
-        "fontSize": 14
-      },
-      {
-        "tipo": "hotspot",
-        "posicion": [
-          -7.33,
-          0.97,
-          18.58
-        ],
-        "destino": "1796875713984_dji_20261207101732_0006_d_5582",
-        "texto": "URB. COLLASUYO",
-        "opacidad": 1,
-        "escala": 1,
-        "icono": "Camera",
-        "color": "#2bb904",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": false,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Poppins",
-        "fontSize": 14
-      },
-      {
-        "tipo": "hotspot",
-        "posicion": [
-          -19.71,
-          1.64,
-          -2.97
-        ],
-        "destino": "1796163038977_dji_20261201104010_0010_d",
-        "texto": "VISTA DEL PROYECTO",
-        "opacidad": 1,
-        "escala": 1,
-        "icono": "Camera",
-        "color": "#2bb904",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": false,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Poppins",
-        "fontSize": 14
-      },
-      {
-        "tipo": "poligono",
-        "vertices": [
-          [
-            -19.84,
-            -1.38,
-            -2.07
-          ],
-          [
-            -19.73,
-            -1.25,
-            -3.06
-          ],
-          [
-            -16.55,
-            -11.11,
-            1.63
-          ],
-          [
-            -15.87,
-            -9.64,
-            7.44
-          ]
-        ],
-        "color": "#3b82f6",
-        "opacidad": 0.45,
-        "colorBorde": "#dd1313",
-        "grosorBorde": 2,
-        "texto": "Lote 1",
-        "manzana": "",
-        "lote": "",
-        "estado": "Disponible",
-        "precio": "",
-        "area": "",
-        "fijo": false,
-        "mostrarEtiqueta": false,
-        "mostrarRelleno": false
-      },
-      {
-        "tipo": "poligono",
-        "vertices": [
-          [
-            -19.59,
-            -1.21,
-            -3.83
-          ],
-          [
-            -19.29,
-            -1.27,
-            -5.12
-          ],
-          [
-            -11.82,
-            -6.93,
-            -14.57
-          ],
-          [
-            -15.07,
-            -8.53,
-            -10.01
-          ],
-          [
-            -9.37,
-            -12.96,
-            -12.01
-          ],
-          [
-            -12.06,
-            -15.69,
-            -2.85
-          ]
-        ],
-        "color": "#ef4444",
-        "opacidad": 0.45,
-        "colorBorde": "#bcda2b",
-        "grosorBorde": 2,
-        "texto": "Lote 1",
-        "manzana": "",
-        "lote": "1",
-        "estado": "Disponible",
-        "precio": "",
-        "area": "",
-        "fijo": false,
-        "mostrarEtiqueta": false
-      }
-    ],
-    "heading": {
-      "x": -19,
-      "y": 54
-    },
-    "norteMagnetico": 0,
-    "filtro": "drone_cielo_azul",
-    "colorSettings": {
-      "preset": "drone_cielo_azul",
-      "brillo": 100,
-      "contraste": 100,
-      "saturacion": 100,
-      "temperatura": 0
-    },
-    "northOffset": 267
   }
 }

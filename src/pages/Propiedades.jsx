@@ -17,6 +17,7 @@ import {
 import { propiedades } from '../data/propiedadesData';
 import { fetchLotesFromSheets } from '../services/googleSheets';
 import { renderTituloPropiedad } from '../utils/renderTitulo';
+import BuyerFaqSection from '../components/BuyerFaqSection';
 
 const renderPrecio = (precio) => {
   if (!precio) return null;
@@ -437,6 +438,9 @@ export default function Propiedades() {
           </div>
         )}
       </section>
+
+      {/* PREGUNTAS FRECUENTES DE COMPRADORES EN JULIACA (Visible + SEO FAQPage) */}
+      <BuyerFaqSection />
 
     </div>
   );

@@ -251,6 +251,7 @@ export const propiedades = [
   },
   {
     id: 4,
+    ocultar: true,
     slug: 'residencial-maravillas-7',
     titulo: 'Residencial Maravillas 7',
     tipo: 'TERRENO / LOTE',

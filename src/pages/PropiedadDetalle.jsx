@@ -113,7 +113,10 @@ export default function PropiedadDetalle() {
 
   useEffect(() => {
     if (propiedad) {
-      document.title = `${propiedad.titulo} | Angel Tour 360°`;
+      const tieneJuliaca = /juliaca/i.test(propiedad.titulo);
+      const sufijoCiudad = tieneJuliaca ? '' : ' en Juliaca';
+      const precioTxt = propiedad.precio ? ` (${propiedad.precio})` : '';
+      document.title = `${propiedad.titulo}${sufijoCiudad}${precioTxt} | Nexus Tour 360°`;
     }
   }, [propiedad]);
 
