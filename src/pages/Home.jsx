@@ -326,7 +326,8 @@ export default function Home() {
                     <img
                       src={imgSrc}
                       alt={prop.titulo}
-                      loading="eager"
+                      loading={isActivo ? 'eager' : 'lazy'}
+                      fetchPriority={isActivo ? 'high' : 'low'}
                       decoding="async"
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />

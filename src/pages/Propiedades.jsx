@@ -300,7 +300,7 @@ export default function Propiedades() {
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-8">
-            {propiedadesFiltradas.map((propiedad) => {
+            {propiedadesFiltradas.map((propiedad, idx) => {
               const esCasaODepto = propiedad.tipo?.toUpperCase().includes('CASA') || 
                                    propiedad.tipo?.toUpperCase().includes('DEPARTAMENTO') || 
                                    propiedad.tipo?.toUpperCase().includes('OFICINA') || 
@@ -319,7 +319,9 @@ export default function Propiedades() {
                       src={propiedad.portada.startsWith('http') || propiedad.portada.startsWith('data:') ? propiedad.portada : `${import.meta.env.BASE_URL.replace(/\/$/, "")}${propiedad.portada}`}
                       alt={`${propiedad.titulo} - ${propiedad.tipo} en ${propiedad.ubicacion} con Recorrido Virtual 360°`}
                       className="w-full h-full object-cover transition-transform duration-500 group-hover/card:scale-105"
-                      loading="lazy"
+                      loading={idx < 3 ? 'eager' : 'lazy'}
+                      fetchPriority={idx < 3 ? 'high' : 'auto'}
+                      decoding="async"
                       onError={(e) => {
                         e.target.src = "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80";
                       }}

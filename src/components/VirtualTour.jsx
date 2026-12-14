@@ -35,21 +35,27 @@ import { fetchLotesFromSheets, getColorForEstado } from '../services/googleSheet
 import Polygon3D from './Polygon3D';
 import { bindZoomSafePointerEvents } from '../utils/canvasEvents';
 
-// Detección y precarga 100% automática de cualquier tour .json en public/tours/
-// Cualquier archivo .json nuevo que agregues a la carpeta se precargará solo en memoria (0ms de latencia).
-const tourFiles = import.meta.glob('../../public/tours/*.json', { eager: true });
-const BUNDLED_TOURS = {};
+// Carga bajo demanda (Code-Splitting) automática de cualquier tour .json en public/tours/
+// Cada propiedad descarga únicamente su propio .json (escalable a 100+ propiedades futuras sin inflar el JS inicial).
+const tourLoaders = import.meta.glob('../../public/tours/*.json');
+const TOUR_LOADERS = {};
+const LOADED_TOURS_CACHE = {};
 
-Object.entries(tourFiles).forEach(([filePath, content]) => {
+Object.entries(tourLoaders).forEach(([filePath, loader]) => {
   const match = filePath.match(/\/([^/]+)\.json$/);
   if (match && match[1]) {
-    const tourKey = match[1];
-    BUNDLED_TOURS[tourKey] = content?.default || content;
+    TOUR_LOADERS[match[1]] = loader;
   }
 });
 
+const resolveAssetUrl = (imgPath) => {
+  if (!imgPath) return '';
+  if (imgPath.startsWith('http') || imgPath.startsWith('data:')) return imgPath;
+  return `${import.meta.env.BASE_URL.replace(/\/$/, '')}${imgPath}`;
+};
+
 const getInitialTour = (id) => {
-  if (typeof window !== 'undefined') {
+  if (import.meta.env.DEV && typeof window !== 'undefined') {
     const saved = localStorage.getItem(`nexus_tour_data_${id}`);
     if (saved && saved !== 'undefined') {
       try {
@@ -58,7 +64,7 @@ const getInitialTour = (id) => {
       } catch (e) {}
     }
   }
-  return BUNDLED_TOURS[id] || (id === 'home' ? tourData : null);
+  return LOADED_TOURS_CACHE[id] || (id === 'home' ? tourData : null);
 };
 
 class ViewerErrorBoundary extends Component {
@@ -210,7 +216,7 @@ function CompassController({ controlsRef, compassRef, northOffset = 0 }) {
 }
 
 // Componente para la esfera 3D con textura panorámica equirrectangular
-function PanoramaSphere({ imagePath, onPointerDown }) {
+function PanoramaSphere({ imagePath, onPointerDown, onReady }) {
   const texture = useLoader(THREE.TextureLoader, imagePath);
 
   // Configurar filtros de textura para alta resolución y fluidez sin difuminado
@@ -221,8 +227,9 @@ function PanoramaSphere({ imagePath, onPointerDown }) {
       texture.generateMipmaps = false;
       texture.colorSpace = THREE.SRGBColorSpace; // Calibración de color sRGB nativo sin oscurecimiento
       texture.needsUpdate = true;
+      if (onReady) onReady(imagePath);
     }
-  }, [texture]);
+  }, [texture, imagePath, onReady]);
 
   return (
     <mesh scale={[-1, 1, 1]} onPointerDown={onPointerDown}>
@@ -774,91 +781,154 @@ export default function VirtualTour({
 
   const [scenes, setScenes] = useState(() => {
     const init = getInitialTour(tourId);
-    return init || tourData;
+    return init || {};
   });
   const [activeSceneKey, setActiveSceneKey] = useState(() => {
     const init = getInitialTour(tourId);
-    return init ? Object.keys(init)[0] : 'sala';
+    return init ? (Object.keys(init)[0] || '__loading__') : '__loading__';
   });
 
   const activeScene = scenes[activeSceneKey] || { nombre: '', imagen: '', hotspots: [], heading: { x: 0, y: 0 }, filtro: 'normal' };
-  const displayImage = activeScene.imagen ? (activeScene.imagen.startsWith('http') || activeScene.imagen.startsWith('data:') ? activeScene.imagen : `${import.meta.env.BASE_URL.replace(/\/$/, "")}${activeScene.imagen}`) : '';
+  const displayImage = resolveAssetUrl(activeScene.imagen);
 
-  // Estado para verificar si la textura panorámica actual ha terminado de descargarse en caché
+  // Estado para verificar si la textura panorámica inicial ya está lista y registro de URLs en caché
   const [imageLoaded, setImageLoaded] = useState(false);
+  const [cachedUrls, setCachedUrls] = useState(() => new Set());
+  const cachedUrlsRef = useRef(new Set());
 
-  // Pre-cargar la imagen panorámica en segundo plano para evitar bloqueos/flicker de React Three Fiber y pantallas negras
+  const markUrlCached = React.useCallback((url) => {
+    if (!url) return;
+    if (!cachedUrlsRef.current.has(url)) {
+      cachedUrlsRef.current.add(url);
+      setCachedUrls(new Set(cachedUrlsRef.current));
+    }
+  }, []);
+
+  const handleSphereReady = React.useCallback((url) => {
+    markUrlCached(url);
+    setImageLoaded(true);
+  }, [markUrlCached]);
+
+  // Reiniciar estado de carga inicial al cambiar de propiedad (tourId)
   useEffect(() => {
+    setImageLoaded(false);
+  }, [tourId]);
+
+  // Descarga con prioridad MÁXIMA de la escena activa (sin competencia de miniaturas ni escenas secundarias)
+  useEffect(() => {
+    if (activeSceneKey === '__loading__') return;
+
     if (!displayImage) {
       setImageLoaded(true);
       return;
     }
-    const img = new Image();
-    const handleLoad = () => setImageLoaded(true);
-    const handleError = () => setImageLoaded(true); // Fallback de seguridad
 
-    img.addEventListener('load', handleLoad);
-    img.addEventListener('error', handleError);
+    if (cachedUrlsRef.current.has(displayImage)) {
+      setImageLoaded(true);
+      return;
+    }
+
+    let settled = false;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      markUrlCached(displayImage);
+      setImageLoaded(true);
+    };
+
+    const img = new Image();
+    img.decoding = 'async';
+    if ('fetchPriority' in img) {
+      img.fetchPriority = 'high';
+    }
+    img.addEventListener('load', finish);
+    img.addEventListener('error', finish);
     img.src = displayImage;
 
-    // Si la imagen ya estaba en la memoria caché del navegador, desbloquear inmediatamente
     if (img.complete) {
-      setImageLoaded(true);
+      finish();
     }
 
     return () => {
-      img.removeEventListener('load', handleLoad);
-      img.removeEventListener('error', handleError);
+      settled = true;
+      img.removeEventListener('load', finish);
+      img.removeEventListener('error', finish);
     };
-  }, [displayImage]);
+  }, [displayImage, activeSceneKey, markUrlCached]);
 
-  const preloadedUrlsRef = useRef(new Set());
-
-  // Precarga escalonada y sin duplicados de las escenas del tour 360 para no saturar la GPU/CPU al rotar
+  // Cola de precarga ESTRICTAMENTE SECUENCIAL (1 imagen a la vez) y SOLO después de que la 1.ª escena ya está visible
   useEffect(() => {
-    if (!scenes || typeof window === 'undefined') return;
+    if (!imageLoaded || activeSceneKey === '__loading__' || !scenes || typeof window === 'undefined') return;
 
     const sceneEntries = Object.entries(scenes);
-    if (sceneEntries.length === 0) return;
+    if (sceneEntries.length <= 1) return;
 
+    const saveData = Boolean(navigator?.connection?.saveData);
     const urlsToPreload = [];
-    sceneEntries.forEach(([_, sc]) => {
-      if (sc && sc.imagen) {
-        const fullUrl = sc.imagen.startsWith('http') || sc.imagen.startsWith('data:')
-          ? sc.imagen
-          : `${import.meta.env.BASE_URL.replace(/\/$/, "")}${sc.imagen}`;
-        if (!preloadedUrlsRef.current.has(fullUrl)) {
-          preloadedUrlsRef.current.add(fullUrl);
-          urlsToPreload.push(fullUrl);
-        }
+
+    sceneEntries.forEach(([key, sc]) => {
+      if (key === activeSceneKey || !sc?.imagen) return;
+      const fullUrl = resolveAssetUrl(sc.imagen);
+      if (fullUrl && !cachedUrlsRef.current.has(fullUrl) && !urlsToPreload.includes(fullUrl)) {
+        urlsToPreload.push(fullUrl);
       }
     });
 
     if (urlsToPreload.length === 0) return;
 
+    // En modo ahorro de datos móvil, precargar solo las 2 escenas siguientes; el resto carga bajo demanda al tocarlas
+    const queue = saveData ? urlsToPreload.slice(0, 2) : urlsToPreload;
+
     let cancelled = false;
     let idx = 0;
     let timerId = null;
+    let activePreloadImg = null;
 
     const preloadNext = () => {
-      if (cancelled || idx >= urlsToPreload.length) return;
-      const url = urlsToPreload[idx++];
-      try {
-        useLoader.preload(THREE.TextureLoader, url);
-      } catch (e) {
-        // Fallback silencioso
+      if (cancelled || idx >= queue.length) return;
+      const url = queue[idx++];
+
+      if (cachedUrlsRef.current.has(url)) {
+        timerId = setTimeout(preloadNext, 80);
+        return;
       }
-      timerId = setTimeout(preloadNext, 250);
+
+      const bgImg = new Image();
+      activePreloadImg = bgImg;
+      bgImg.decoding = 'async';
+      if ('fetchPriority' in bgImg) {
+        bgImg.fetchPriority = 'low';
+      }
+
+      const onDone = () => {
+        if (cancelled) return;
+        markUrlCached(url);
+        try {
+          useLoader.preload(THREE.TextureLoader, url);
+        } catch (e) {
+          // Fallback silencioso
+        }
+        // Pausa breve entre descargas para mantener rotación 3D fluida a 60 FPS
+        timerId = setTimeout(preloadNext, 350);
+      };
+
+      bgImg.onload = onDone;
+      bgImg.onerror = onDone;
+      bgImg.src = url;
     };
 
-    // Esperar brevemente a que la escena inicial se asiente antes de precargar las demás
-    timerId = setTimeout(preloadNext, 400);
+    // Dar 600ms de prioridad exclusiva a la GPU/escena inicial antes de iniciar la cola secundaria
+    timerId = setTimeout(preloadNext, 600);
 
     return () => {
       cancelled = true;
       if (timerId) clearTimeout(timerId);
+      if (activePreloadImg) {
+        activePreloadImg.onload = null;
+        activePreloadImg.onerror = null;
+      }
     };
-  }, [scenes]);
+  }, [scenes, imageLoaded, activeSceneKey, markUrlCached]);
 
 
   // Iniciar con overlay activo para cubrir el frame inicial de carga y orientación de cámara
@@ -1003,57 +1073,74 @@ export default function VirtualTour({
         }
       };
 
-      // 1. LocalStorage (si fue editado localmente)
-      const localSaved = localStorage.getItem(`nexus_tour_data_${tourId}`);
-      if (localSaved && localSaved !== 'undefined') {
-        try {
-          const cleanedSaved = localSaved
-            .replace(/\/descargas_kuula\//g, '/tour/')
-            .replace(/\.(jpg|jpeg|png)(["'?])/gi, '.webp$2');
-          const parsed = JSON.parse(cleanedSaved);
-          
-          let isConsistent = true;
-          if (tourId === 'inmobiliaria') {
-            const hasCasaImages = Object.values(parsed).some(scene => 
-              scene.imagen && scene.imagen.includes('casasalidapuno')
-            );
-            if (hasCasaImages) isConsistent = false;
-          }
-          if (tourId === 'altorinconada') {
-            const hasTaparachiImages = Object.values(parsed).some(scene =>
-              scene.imagen && scene.imagen.includes('taparachi-810')
-            );
-            if (hasTaparachiImages) isConsistent = false;
-          }
-          const hasDeletedPaths = Object.values(parsed).some(scene =>
-            scene.imagen && (scene.imagen.includes('terreno_shuancane') || scene.imagen.includes('colegio_SC') || scene.imagen.includes('RodolfoDiesel'))
-          );
-          if (hasDeletedPaths) isConsistent = false;
+      // 1. LocalStorage (solo en entorno local de desarrollo para el editor interno 360°)
+      if (import.meta.env.DEV) {
+        const localSaved = localStorage.getItem(`nexus_tour_data_${tourId}`);
+        if (localSaved && localSaved !== 'undefined') {
+          try {
+            const cleanedSaved = localSaved
+              .replace(/\/descargas_kuula\//g, '/tour/')
+              .replace(/\.(jpg|jpeg|png)(["'?])/gi, '.webp$2');
+            const parsed = JSON.parse(cleanedSaved);
 
-          if (!isConsistent) {
-            localStorage.removeItem(`nexus_tour_data_${tourId}`);
-          } else {
-            const firstScene = Object.keys(parsed)[0];
-            if (firstScene) {
-              if (cleanedSaved !== localSaved) {
-                localStorage.setItem(`nexus_tour_data_${tourId}`, cleanedSaved);
-              }
-              finishLoad(parsed, firstScene);
-              return;
+            let isConsistent = true;
+            if (tourId === 'inmobiliaria') {
+              const hasCasaImages = Object.values(parsed).some(scene =>
+                scene.imagen && scene.imagen.includes('casasalidapuno')
+              );
+              if (hasCasaImages) isConsistent = false;
             }
+            if (tourId === 'altorinconada') {
+              const hasTaparachiImages = Object.values(parsed).some(scene =>
+                scene.imagen && scene.imagen.includes('taparachi-810')
+              );
+              if (hasTaparachiImages) isConsistent = false;
+            }
+            const hasDeletedPaths = Object.values(parsed).some(scene =>
+              scene.imagen && (scene.imagen.includes('terreno_shuancane') || scene.imagen.includes('colegio_SC') || scene.imagen.includes('RodolfoDiesel'))
+            );
+            if (hasDeletedPaths) isConsistent = false;
+
+            if (!isConsistent) {
+              localStorage.removeItem(`nexus_tour_data_${tourId}`);
+            } else {
+              const firstScene = Object.keys(parsed)[0];
+              if (firstScene) {
+                if (cleanedSaved !== localSaved) {
+                  localStorage.setItem(`nexus_tour_data_${tourId}`, cleanedSaved);
+                }
+                finishLoad(parsed, firstScene);
+                return;
+              }
+            }
+          } catch (e) {
+            console.error(e);
           }
-        } catch (e) {
-          console.error(e);
         }
       }
 
-      // 2. Bundled en memoria para carga ultrarrápida (0ms de latencia)
-      if (BUNDLED_TOURS[tourId]) {
-        const bundled = BUNDLED_TOURS[tourId];
-        const firstScene = Object.keys(bundled)[0];
+      // 2. Chunk JSON dividido por propiedad (carga bajo demanda con caché instantánea en memoria)
+      if (LOADED_TOURS_CACHE[tourId]) {
+        const cachedTour = LOADED_TOURS_CACHE[tourId];
+        const firstScene = Object.keys(cachedTour)[0];
         if (firstScene) {
-          finishLoad(bundled, firstScene);
+          finishLoad(cachedTour, firstScene);
           return;
+        }
+      }
+
+      if (TOUR_LOADERS[tourId]) {
+        try {
+          const mod = await TOUR_LOADERS[tourId]();
+          const bundled = mod?.default || mod;
+          if (bundled && Object.keys(bundled).length > 0) {
+            LOADED_TOURS_CACHE[tourId] = bundled;
+            const firstScene = Object.keys(bundled)[0];
+            finishLoad(bundled, firstScene);
+            return;
+          }
+        } catch (e) {
+          console.warn(`Fallo al cargar chunk de tourId: ${tourId}`, e);
         }
       }
 
@@ -1142,16 +1229,28 @@ export default function VirtualTour({
     };
 
     // Verificar si la imagen ya está en memoria caché del navegador
+    if (cachedUrlsRef.current.has(fullUrl)) {
+      executeSoftFade();
+      return;
+    }
+
     const checkImg = new Image();
+    checkImg.decoding = 'async';
+    if ('fetchPriority' in checkImg) {
+      checkImg.fetchPriority = 'high';
+    }
     checkImg.src = fullUrl;
 
     if (checkImg.complete) {
-      // Imagen ya disponible: disolvencia inmediata
+      markUrlCached(fullUrl);
       executeSoftFade();
     } else {
       // Si la red aún está descargando, MANTENEMOS la escena actual visible sin oscurecer
       setNavigatingToScene(targetDestiny);
-      checkImg.onload = () => executeSoftFade();
+      checkImg.onload = () => {
+        markUrlCached(fullUrl);
+        executeSoftFade();
+      };
       checkImg.onerror = () => executeSoftFade(); // Fallback de seguridad
     }
   };
@@ -1286,7 +1385,7 @@ export default function VirtualTour({
         }}
       >
         <Suspense fallback={<LoaderFallback />}>
-          {displayImage && <PanoramaSphere imagePath={displayImage} />}
+          {displayImage && <PanoramaSphere imagePath={displayImage} onReady={handleSphereReady} />}
 
           {activeScene.hotspots?.map((hs, index) => {
             if (hs.tipo === 'poligono' || hs.tipo === 'linea') {
@@ -1530,7 +1629,10 @@ export default function VirtualTour({
             id="scenes-scroll-container"
             className="flex-grow h-full flex gap-2.5 overflow-x-auto scrollbar-none items-center px-2 md:px-2 py-2"
           >
-            {Object.keys(scenes).map((sceneKey) => (
+            {Object.keys(scenes).map((sceneKey) => {
+              const thumbUrl = resolveAssetUrl(scenes[sceneKey]?.imagen);
+              const isThumbCached = thumbUrl && cachedUrls.has(thumbUrl);
+              return (
               <button
                 key={`thumb-${sceneKey}`}
                 onClick={() => handleNavigate(sceneKey)}
@@ -1541,13 +1643,24 @@ export default function VirtualTour({
                     : 'bg-white/5 border-white/5 text-gray-400 hover:text-white hover:bg-white/10'
                   }`}
               >
-                <div className="w-5 h-5 md:w-6 md:h-6 rounded-md overflow-hidden border border-white/10 flex-shrink-0">
-                  <img src={scenes[sceneKey].imagen ? (scenes[sceneKey].imagen.startsWith('http') || scenes[sceneKey].imagen.startsWith('data:') ? scenes[sceneKey].imagen : `${import.meta.env.BASE_URL.replace(/\/$/, "")}${scenes[sceneKey].imagen}`) : ''} alt={scenes[sceneKey].nombre} className="w-full h-full object-cover pointer-events-none" />
+                <div className="w-5 h-5 md:w-6 md:h-6 rounded-md overflow-hidden border border-white/10 flex-shrink-0 flex items-center justify-center bg-slate-900/90">
+                  {isThumbCached ? (
+                    <img
+                      src={thumbUrl}
+                      alt={scenes[sceneKey].nombre}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover pointer-events-none"
+                    />
+                  ) : (
+                    <Camera className="w-3 h-3 text-cyan-400/75 pointer-events-none" />
+                  )}
                 </div>
 
                 <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-semibold">{scenes[sceneKey].nombre}</span>
               </button>
-            ))}
+              );
+            })}
           </div>
 
           {/* Indicador Derecho (Chevron con fade) - Solo Móviles */}
