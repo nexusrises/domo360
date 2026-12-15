@@ -1031,7 +1031,10 @@ export default function VirtualTour({
         if (conectarSheets) {
           fetchLotesFromSheets().then((sheetsLotes) => {
             if (sheetsLotes && sheetsLotes.length > 0) {
-              const targetProject = tourId.toLowerCase().startsWith('inmobiliaria') ? 'inmobiliaria' : tourId.toLowerCase();
+              const lowerTourId = tourId.toLowerCase();
+              const targetProject = lowerTourId === 'inmobiliaria7'
+                ? 'sanluis'
+                : (lowerTourId.startsWith('inmobiliaria') ? 'inmobiliaria' : lowerTourId);
               const projectLotes = sheetsLotes.filter(l => 
                 l.proyecto && l.proyecto.toString().trim().toLowerCase() === targetProject
               );

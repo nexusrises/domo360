@@ -3,6 +3,7 @@
 const API_URL = import.meta.env.VITE_GOOGLE_SHEETS_API_URL || 'https://script.google.com/macros/s/AKfycbyzQdWdh8QEeoO-277fk7r36k1nAgE7Vi4B5l2yUmQ2CnZEBrrS6Jy2iCXjEWyRXArCfQ/exec';
 const EXTRA_SHEETS_URLS = [
   'https://script.google.com/macros/s/AKfycbwEGhFDmao5t_CoV6Ybe_xksrAevOJPQRIqevUFD1BT9-yPoNzAhpBKHTBJzqRfLXh-SA/exec', // La Joya de Collasuyo
+  'https://script.google.com/macros/s/AKfycbxsDmrlOA1fQmydusikYtd300zAX9wELbsRl4pTY1unyOaEgY7ni3p57m2oGdgLqAvH/exec', // Habilitación Urbana San Luis (ID 4)
 ];
 
 // Caché en memoria para evitar llamadas redundantes de red

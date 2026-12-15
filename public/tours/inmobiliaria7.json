@@ -1,46 +1,21 @@
 {
-  "01_rm_vista_lugares_referencia_2696": {
-    "nombre": "Vista aerea",
-    "imagen": "/tour/01_rm_vista_lugares_referencia.webp",
+  "1797305454086_dji_20261214121040_0015_d_6176": {
+    "nombre": "ingreso 1",
+    "imagen": "/tour/proyectocusco/1797305454086_DJI_20261214121040_0015_D.webp",
     "hotspots": [
       {
         "tipo": "hotspot",
         "posicion": [
-          -16.99,
-          -8,
-          6.89
+          -2.15,
+          0.35,
+          -19.88
         ],
-        "destino": "02_residencial_maravillas_1585",
-        "texto": "Maravillas  1",
+        "destino": "_self",
+        "texto": "PUENTE MARAVILLAS",
         "opacidad": 1,
         "escala": 1,
         "icono": "ArrowDown",
-        "color": "#00ff2a",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": false,
-        "cursiva": false,
-        "mostrarTextoSiempre": false,
-        "fuente": "Montserrat",
-        "fontSize": 18,
-        "fondoTransparente": false
-      },
-      {
-        "tipo": "hotspot",
-        "posicion": [
-          -6.65,
-          -3.89,
-          18.46
-        ],
-        "destino": "04_mara_ii_mz_c_8506",
-        "texto": "Maravillas  2",
-        "opacidad": 1,
-        "escala": 1,
-        "icono": "ArrowDown",
-        "color": "#0af545",
+        "color": "#f59e0b",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -51,511 +26,68 @@
         "mostrarTextoSiempre": true,
         "fuente": "Montserrat",
         "fontSize": 15
-      }
-    ],
-    "heading": {
-      "x": -29,
-      "y": 124
-    },
-    "norteMagnetico": 145,
-    "filtro": "normal",
-    "northOffset": 178
-  },
-  "02_residencial_maravillas_1585": {
-    "nombre": "Maravillas 1",
-    "imagen": "/tour/02_residencial_maravillas.webp",
-    "hotspots": [
-      {
-        "tipo": "hotspot",
-        "posicion": [
-          18.38,
-          0.19,
-          7.88
-        ],
-        "destino": "04_mara_ii_mz_c_8506",
-        "texto": "Maravillas 2",
-        "opacidad": 1,
-        "escala": 0.7,
-        "icono": "ArrowDown",
-        "color": "#f50a0a",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": true,
-        "fondoTransparente": false,
-        "colorFondo": "#ffffff",
-        "colorTexto": "#000980",
-        "fontSize": 23
       },
       {
-        "tipo": "hotspot",
+        "tipo": "texto",
         "posicion": [
-          11.04,
-          -0.62,
-          -16.66
+          10.09,
+          -9.65,
+          -14.32
         ],
-        "destino": "_self",
-        "texto": "Colegio \n\"Jose Olaya\"",
-        "opacidad": 1,
-        "escala": 0.9,
-        "icono": "ArrowDown",
-        "color": "#ff0000",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "fontSize": 22,
-        "colorFondo": "#ffffff",
-        "colorTexto": "#0006bd",
-        "negrita": true,
-        "cursiva": false
-      },
-      {
-        "tipo": "manzana",
-        "posicion": [
-          -17.29,
-          -9.72,
-          2.59
-        ],
-        "texto": "MZ B",
+        "texto": "GRIFO - CORI",
         "colorTexto": "#ffffff",
-        "colorFondo": "#f73b3b",
-        "opacidad": 1,
-        "escala": 1.4,
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
         "inclinacion": 0,
-        "posicionTipo": "piso",
+        "posicionTipo": "2d",
         "escalaZoom": false,
-        "sombra": false,
+        "sombra": true,
         "fijo": false,
         "negrita": true,
         "cursiva": false,
         "mostrarTextoSiempre": true,
         "fuente": "Montserrat",
-        "rotacion": 0
+        "fondoTransparente": true,
+        "volumen3D": 3
       },
       {
-        "tipo": "lote",
+        "tipo": "texto",
         "posicion": [
-          -17.67,
-          -6.81,
-          6.43
+          -8.99,
+          -17.33,
+          4.35
         ],
-        "manzana": "B",
-        "lote": "1",
-        "estado": "Disponible",
-        "precio": "S/. 45,000",
-        "area": "159 m²",
-        "color": "#22c55e",
-        "opacidad": 1,
+        "texto": "INGRESO",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
         "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
+        "inclinacion": 72,
+        "posicionTipo": "piso",
         "escalaZoom": false,
         "sombra": true,
         "fijo": false,
         "negrita": true,
         "cursiva": false,
         "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -16.64,
-          -8.31,
-          7.35
-        ],
-        "manzana": "B",
-        "lote": "2",
-        "estado": "Disponible",
-        "precio": "S/. 43,000",
-        "area": "160 m²",
-        "color": "#22c55e",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -14.75,
-          -9.92,
-          9.16
-        ],
-        "manzana": "B",
-        "lote": "3",
-        "estado": "Disponible",
-        "precio": "S/. 43,000",
-        "area": "160 m²",
-        "color": "#22c55e",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -12.8,
-          -11.43,
-          10.27
-        ],
-        "manzana": "B",
-        "lote": "4",
-        "estado": "Vendido",
-        "precio": "S/. 45,000",
-        "area": "160 m²",
-        "color": "#ef4444",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -14.79,
-          -11.26,
-          7.38
-        ],
-        "manzana": "B",
-        "lote": "5",
-        "estado": "Vendido",
-        "precio": "S/. 32,000",
-        "area": "160 m²",
-        "color": "#ef4444",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -15.38,
-          -11.67,
-          5.22
-        ],
-        "manzana": "B",
-        "lote": "6",
-        "estado": "Disponible",
-        "precio": "S/. 35,001",
-        "area": "160 m²",
-        "color": "#22c55e",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -15.83,
-          -11.82,
-          3.11
-        ],
-        "manzana": "B",
-        "lote": "7",
-        "estado": "Vendido",
-        "precio": "S/. 32,000",
-        "area": "160 m²",
-        "color": "#ef4444",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -16.05,
-          -11.91,
-          0.63
-        ],
-        "manzana": "B",
-        "lote": "8",
-        "estado": "Vendido",
-        "precio": "S/. 32,000",
-        "area": "160 m²",
-        "color": "#ef4444",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -16.04,
-          -11.8,
-          -1.85
-        ],
-        "manzana": "B",
-        "lote": "9",
-        "estado": "Disponible",
-        "precio": "S/. 35,002",
-        "area": "160 m²",
-        "color": "#22c55e",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -15.77,
-          -11.54,
-          -4.25
-        ],
-        "manzana": "B",
-        "lote": "10",
-        "estado": "Reservado con S/. 100",
-        "precio": "S/. 32,000",
-        "area": "160 m²",
-        "color": "#eab308",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -17.83,
-          -8.64,
-          -2.7
-        ],
-        "manzana": "B",
-        "lote": "11",
-        "estado": "Disponible",
-        "precio": "S/. 32,000",
-        "area": "160 m²",
-        "color": "#22c55e",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -18.59,
-          -6.91,
-          -2.56
-        ],
-        "manzana": "B",
-        "lote": "12",
-        "estado": "Disponible",
-        "precio": "S/. 35,003",
-        "area": "160 m²",
-        "color": "#22c55e",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -18.3,
-          -8.07,
-          0.22
-        ],
-        "manzana": "B",
-        "lote": "13",
-        "estado": "Reservado con S/. 100",
-        "precio": "S/. 32,000",
-        "area": "160 m²",
-        "color": "#eab308",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -18.14,
-          -8.11,
-          2.32
-        ],
-        "manzana": "B",
-        "lote": "14",
-        "estado": "Reservado con S/. 100",
-        "precio": "S/. 32,000",
-        "area": "160 m²",
-        "color": "#eab308",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      },
-      {
-        "tipo": "lote",
-        "posicion": [
-          -17.82,
-          -8.02,
-          4.27
-        ],
-        "manzana": "B",
-        "lote": "15",
-        "estado": "Vendido",
-        "precio": "S/. 35,004",
-        "area": "160 m²",
-        "color": "#ef4444",
-        "opacidad": 1,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat"
-      }
-    ],
-    "heading": {
-      "x": -26,
-      "y": 172
-    },
-    "norteMagnetico": 0,
-    "filtro": "hdr",
-    "northOffset": 253
-  },
-  "04_mara_ii_mz_c_8506": {
-    "nombre": "Maravillas 2",
-    "imagen": "/tour/04_mara_ii_mz_c.webp",
-    "hotspots": [
-      {
-        "tipo": "hotspot",
-        "posicion": [
-          -16.14,
-          -2.16,
-          11.61
-        ],
-        "destino": "01_rm_vista_lugares_referencia_2696",
-        "texto": "Maravillas   1",
-        "opacidad": 1,
-        "escala": 0.7,
-        "icono": "ArrowDown",
-        "color": "#ff0000",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": false,
-        "cursiva": false,
-        "fontSize": 21
+        "fuente": "Montserrat",
+        "fondoTransparente": true,
+        "fontSize": 30,
+        "volumen3D": 7,
+        "direccion3D": 65
       },
       {
         "tipo": "hotspot",
         "posicion": [
-          -18.28,
-          -2.9,
-          -7.57
+          2.2,
+          0.9,
+          19.86
         ],
         "destino": "_self",
-        "texto": "COLEGIO\n\"JOSE OLAYA\"",
+        "texto": "CARRETERA A CUSCO",
         "opacidad": 1,
-        "escala": 0.6,
+        "escala": 1,
         "icono": "ArrowDown",
         "color": "#f59e0b",
         "inclinacion": 0,
@@ -563,26 +95,201 @@
         "escalaZoom": false,
         "sombra": true,
         "fijo": false,
-        "negrita": true,
+        "negrita": false,
         "cursiva": false,
-        "fontSize": 23,
-        "fuente": "Archivo Black",
-        "colorFondo": "#f7f7f7",
-        "colorTexto": "#001b85"
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 13
       },
       {
         "tipo": "hotspot",
         "posicion": [
-          -19.99,
-          0.44,
-          0.45
+          -19.76,
+          -0.91,
+          2.92
         ],
-        "destino": "01_rm_vista_lugares_referencia_2696",
-        "texto": "VISTA AEREA \nDE LOS PROYECTOS",
+        "destino": "1797305449238_dji_20261214115032_0007_d_6174",
+        "texto": "LOTES",
         "opacidad": 1,
-        "escala": 0.6,
-        "icono": "ArrowRight",
-        "color": "#0a9bf5",
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#22c502",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat"
+      }
+    ],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    },
+    "northOffset": 152
+  },
+  "1797305449238_dji_20261214115032_0007_d_6174": {
+    "nombre": "ingreso 2",
+    "imagen": "/tour/proyectocusco/1797305449238_DJI_20261214115032_0007_D.webp",
+    "hotspots": [
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            -19.97,
+            -1,
+            0.55
+          ],
+          [
+            -18.57,
+            -0.88,
+            -7.37
+          ],
+          [
+            -12.19,
+            -4.73,
+            -15.13
+          ],
+          [
+            -15.67,
+            -4.97,
+            11.39
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.15,
+        "colorBorde": "#e9fa00",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "A",
+        "lote": "1",
+        "estado": "Disponible",
+        "precio": "",
+        "area": "",
+        "fijo": false,
+        "mostrarEtiqueta": false
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -19.5,
+          -2.57,
+          -3.63
+        ],
+        "texto": "PROYECTO INMOBILIARIO\nSAN LUIS",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true,
+        "volumen3D": 4,
+        "fontSize": 13
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.98,
+          0.74,
+          0.63
+        ],
+        "destino": "1797305454086_dji_20261214121040_0015_d_6176",
+        "texto": "INGRESO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#31c408",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat"
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          6.1,
+          1.13,
+          19.01
+        ],
+        "texto": "CARRETERA A CUSCO",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true,
+        "fontSize": 17,
+        "volumen3D": 5
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          11.69,
+          1.39,
+          -16.17
+        ],
+        "destino": "_self",
+        "texto": "PUENTE MARAVILLAS",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat"
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.19,
+          -4.69,
+          -3.12
+        ],
+        "destino": "1797305451736_dji_20261214115557_0014_d_6175",
+        "texto": "  ",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#4bcb06",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -592,52 +299,85 @@
         "cursiva": false,
         "mostrarTextoSiempre": true,
         "fuente": "Montserrat",
-        "fontSize": 15,
-        "colorFondo": "#3a6bdf"
-      },
-      {
-        "tipo": "poligono",
-        "vertices": [
-          [
-            4.53,
-            -17.13,
-            9.27
-          ],
-          [
-            -1,
-            -17.89,
-            8.89
-          ],
-          [
-            0.07,
-            -18.45,
-            -7.71
-          ],
-          [
-            5.54,
-            -17.62,
-            -7.68
-          ]
-        ],
-        "color": "#22c55e",
-        "opacidad": 0.4,
-        "colorBorde": "#ffffff",
-        "grosorBorde": 6,
-        "texto": "Lote 1",
-        "manzana": "A",
-        "lote": "1",
-        "estado": "Disponible",
-        "precio": "36 000",
-        "area": "160",
-        "fijo": false
+        "fondoTransparente": true
       }
     ],
     "heading": {
-      "x": -23,
-      "y": 93
+      "x": -53,
+      "y": 58
     },
     "norteMagnetico": 0,
-    "filtro": "bright",
-    "northOffset": 294
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    },
+    "northOffset": 155
+  },
+  "1797305451736_dji_20261214115557_0014_d_6175": {
+    "nombre": "proyecto 1",
+    "imagen": "/tour/proyectocusco/1797305451736_DJI_20261214115557_0014_D.webp",
+    "hotspots": [
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -2.7,
+          -0.57,
+          19.81
+        ],
+        "destino": "1797305449238_dji_20261214115032_0007_d_6174",
+        "texto": "INGRESO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#37bb07",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 12
+      }
+    ],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    },
+    "northOffset": 65
+  },
+  "1797305446897_dji_20261214114616_0001_d_6172": {
+    "nombre": "proyecto 2",
+    "imagen": "/tour/proyectocusco/1797305446897_DJI_20261214114616_0001_D.webp",
+    "hotspots": [],
+    "heading": {
+      "x": 0,
+      "y": 0
+    },
+    "norteMagnetico": 0,
+    "filtro": "normal",
+    "colorSettings": {
+      "preset": "normal",
+      "brillo": 100,
+      "contraste": 100,
+      "saturacion": 100,
+      "temperatura": 0
+    },
+    "northOffset": 181
   }
 }

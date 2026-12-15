@@ -1157,7 +1157,10 @@ export default function TourEditorPage() {
       // Función helper para cruzar datos en caliente
       const injectSheetsData = (parsedTourData, rawSheets) => {
         if (!rawSheets || rawSheets.length === 0) return parsedTourData;
-        const targetProject = tourId.toLowerCase().startsWith('inmobiliaria') ? 'inmobiliaria' : tourId.toLowerCase();
+        const lowerTourId = tourId.toLowerCase();
+        const targetProject = lowerTourId === 'inmobiliaria7'
+          ? 'sanluis'
+          : (lowerTourId.startsWith('inmobiliaria') ? 'inmobiliaria' : lowerTourId);
         const projectLotes = rawSheets.filter(l => 
           l.proyecto && l.proyecto.toString().trim().toLowerCase() === targetProject
         );
