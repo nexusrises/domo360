@@ -24,6 +24,7 @@ import {
 } from 'lucide-react';
 import { propiedades } from '../data/propiedadesData';
 import BuyerFaqSection from '../components/BuyerFaqSection';
+import { shareProperty } from '../utils/shareProperty';
 import { renderTituloPropiedad } from '../utils/renderTitulo';
 
 const renderPrecio = (precio) => {
@@ -123,33 +124,8 @@ export default function Home() {
   const handleShare = async (e, prop) => {
     e.preventDefault();
     e.stopPropagation();
-    const shareUrl = `${window.location.origin}/${prop.slug}`;
-    const shareData = {
-      title: `${prop.titulo} | Nexus Tour 360°`,
-      text: `¡Mira esta propiedad destacada con recorrido 360° en ${prop.ubicacion}!`,
-      url: shareUrl
-    };
-
-    if (navigator.share) {
-      try {
-        await navigator.share(shareData);
-        return;
-      } catch (err) {
-        if (err.name !== 'AbortError') console.log(err);
-      }
-    }
-
-    try {
-      await navigator.clipboard.writeText(shareUrl);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2500);
-    } catch {
-      const textarea = document.createElement('textarea');
-      textarea.value = shareUrl;
-      document.body.appendChild(textarea);
-      textarea.select();
-      document.execCommand('copy');
-      document.body.removeChild(textarea);
+    const result = await shareProperty(prop);
+    if (result === 'copied') {
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);
     }

@@ -18,6 +18,7 @@ import { propiedades } from '../data/propiedadesData';
 import { fetchLotesFromSheets } from '../services/googleSheets';
 import { renderTituloPropiedad } from '../utils/renderTitulo';
 import BuyerFaqSection from '../components/BuyerFaqSection';
+import { shareProperty } from '../utils/shareProperty';
 
 const renderPrecio = (precio) => {
   if (!precio) return null;
@@ -90,35 +91,8 @@ export default function Propiedades() {
   const handleShare = async (e, propiedad) => {
     e.preventDefault();
     e.stopPropagation();
-    const shareUrl = `${window.location.origin}/${propiedad.slug}`;
-    const shareData = {
-      title: `${propiedad.titulo} | Nexus Tour 360°`,
-      text: `¡Mira esta propiedad con recorrido virtual 360° en ${propiedad.ubicacion}!`,
-      url: shareUrl
-    };
-
-    if (navigator.share) {
-      try {
-        await navigator.share(shareData);
-        return;
-      } catch (err) {
-        if (err.name !== 'AbortError') {
-          console.log('Error sharing:', err);
-        }
-      }
-    }
-
-    try {
-      await navigator.clipboard.writeText(shareUrl);
-      setCopiedId(propiedad.id);
-      setTimeout(() => setCopiedId(null), 2500);
-    } catch {
-      const textarea = document.createElement('textarea');
-      textarea.value = shareUrl;
-      document.body.appendChild(textarea);
-      textarea.select();
-      document.execCommand('copy');
-      document.body.removeChild(textarea);
+    const result = await shareProperty(propiedad);
+    if (result === 'copied') {
       setCopiedId(propiedad.id);
       setTimeout(() => setCopiedId(null), 2500);
     }

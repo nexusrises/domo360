@@ -1,14 +1,18 @@
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
+import sharp from 'sharp'
 import { propiedades } from '../src/data/propiedadesData.js'
 import { buyerFaqs } from '../src/data/buyerFaqs.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const distDir = path.resolve(__dirname, '../dist')
 const publicDir = path.resolve(__dirname, '../public')
+const ogDir = path.join(distDir, 'og')
 const indexHtmlPath = path.join(distDir, 'index.html')
 const SITE_URL = 'https://nexusdomo360.com'
+const OG_VERSION = '2'
+const DEFAULT_HOME_PORTADA = '/tour/joyacollasuyo/1796163048110_DJI_20261201105134_0015_D.webp'
 
 if (!fs.existsSync(indexHtmlPath)) {
   console.error('Error: dist/index.html no existe. Ejecuta vite build primero.')
@@ -79,14 +83,15 @@ function renderShell(innerMainHtml) {
       </div>`
 }
 
-function renderPropertyCardHtml(prop) {
+function renderPropertyCardHtml(prop, idx = 1) {
   const propUrl = `${SITE_URL}/${prop.slug}/`
   const imgUrl = toAbsoluteImage(prop.portada)
   const altText = `${prop.titulo} - ${prop.ubicacion || 'Juliaca, Puno'}`
+  const loadingAttr = idx === 0 ? 'eager' : 'lazy'
   return `
             <article style="margin-bottom:1.5rem;padding:1rem;border:1px solid #e2e8f0;border-radius:0.75rem;background:#ffffff;">
               <a href="${propUrl}">
-                <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(altText)}" style="max-width:100%;height:auto;border-radius:0.5rem;margin-bottom:0.75rem;" loading="lazy" />
+                <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(altText)}" style="max-width:100%;height:auto;border-radius:0.5rem;margin-bottom:0.75rem;" loading="${loadingAttr}" />
               </a>
               <h3><a href="${propUrl}">${escapeHtml(prop.titulo)}</a></h3>
               <p>
@@ -319,7 +324,7 @@ function buildPropertyBodyHtml(prop) {
               ${prop.medidas ? `<li><strong>Medidas perimétricas:</strong> ${escapeHtml(prop.medidas)}</li>` : ''}
               <li><strong>Tour Virtual 360°:</strong> Disponible en esta página</li>
             </ul>
-            <img src="${escapeHtml(toAbsoluteImage(prop.portada))}" alt="${escapeHtml(prop.titulo)} - ${escapeHtml(prop.ubicacion || 'Juliaca')}" style="max-width:100%;height:auto;border-radius:0.75rem;margin:1rem 0;" loading="lazy" />
+            <img src="${escapeHtml(toAbsoluteImage(prop.portada))}" alt="${escapeHtml(prop.titulo)} - ${escapeHtml(prop.ubicacion || 'Juliaca')}" style="max-width:100%;height:auto;border-radius:0.75rem;margin:1rem 0;" loading="eager" />
             <section style="margin-top:1.5rem;">
               <h2>Descripción Completa del Inmueble</h2>
               ${paragraphs}
@@ -355,6 +360,8 @@ function injectSeoIntoHtml(htmlTemplate, {
     .replace(/<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${safeTitle}" />`)
     .replace(/<meta property="og:description" content="[^"]*" \/>/, `<meta property="og:description" content="${safeDesc}" />`)
     .replace(/<meta property="og:image" content="[^"]*" \/>/, `<meta property="og:image" content="${safeImg}" />`)
+    .replace(/<meta property="og:image:secure_url" content="[^"]*" \/>/, `<meta property="og:image:secure_url" content="${safeImg}" />`)
+    .replace(/<meta property="og:image:alt" content="[^"]*" \/>/, `<meta property="og:image:alt" content="${safeTitle}" />`)
     .replace(/<meta name="twitter:url" content="[^"]*" \/>/, `<meta name="twitter:url" content="${safeCanonical}" />`)
     .replace(/<meta name="twitter:title" content="[^"]*" \/>/, `<meta name="twitter:title" content="${safeTitle}" />`)
     .replace(/<meta name="twitter:description" content="[^"]*" \/>/, `<meta name="twitter:description" content="${safeDesc}" />`)
@@ -379,12 +386,51 @@ function injectSeoIntoHtml(htmlTemplate, {
   return out
 }
 
+// Generador automático de imágenes Open Graph (1200x630 JPG < 240 KB) compatibles al 100% con WhatsApp y Redes
+if (!fs.existsSync(ogDir)) {
+  fs.mkdirSync(ogDir, { recursive: true })
+}
+
+async function generateOgJpg(sourceRelPath, outputSlug) {
+  const cleanRel = String(sourceRelPath || DEFAULT_HOME_PORTADA).replace(/^\/+/, '')
+  const inputFile = path.join(publicDir, cleanRel)
+  const fallbackFile = path.join(publicDir, DEFAULT_HOME_PORTADA.replace(/^\/+/, ''))
+  const finalInput = fs.existsSync(inputFile) ? inputFile : fallbackFile
+
+  if (!fs.existsSync(finalInput)) {
+    return toAbsoluteImage(sourceRelPath)
+  }
+
+  const outFile = path.join(ogDir, `${outputSlug}.jpg`)
+  const qualities = [78, 68, 58, 48]
+  let finalBytes = 0
+
+  for (const quality of qualities) {
+    const buffer = await sharp(finalInput)
+      .resize(1200, 630, { fit: 'cover', position: 'centre' })
+      .jpeg({ quality, progressive: true, mozjpeg: true })
+      .toBuffer()
+
+    finalBytes = buffer.length
+    if (buffer.length <= 240 * 1024 || quality === qualities[qualities.length - 1]) {
+      fs.writeFileSync(outFile, buffer)
+      break
+    }
+  }
+
+  console.log(`  🖼 OG WhatsApp: dist/og/${outputSlug}.jpg (${Math.round(finalBytes / 1024)} KB)`)
+  return `${SITE_URL}/og/${outputSlug}.jpg?v=${OG_VERSION}`
+}
+
+console.log('🖼 Generando miniaturas JPG optimizadas (1200x630 < 240 KB) para WhatsApp y Redes...')
+const homeOgUrl = await generateOgJpg(DEFAULT_HOME_PORTADA, 'home')
+
 // 1. Enriquecer la portada principal dist/index.html
 const homeHtml = injectSeoIntoHtml(baseHtml, {
   title: 'Terrenos y Casas en Venta en Juliaca con Tour 360° | Nexus Tour 360°',
   description: 'Compra terrenos, lotes en preventa y casas en Juliaca con recorridos virtuales 360°, vistas con dron y documentos verificados en SUNARP. ¡Explora hoy!',
   canonicalUrl: `${SITE_URL}/`,
-  imageUrl: toAbsoluteImage('/tour/joyacollasuyo/1796163048110_DJI_20261201105134_0015_D.webp'),
+  imageUrl: homeOgUrl,
   bodyHtml: buildHomeBodyHtml(),
   extraSchemas: [
     buildItemListSchema(`${SITE_URL}/`, 'Terrenos y Casas Destacadas en Venta en Juliaca'),
@@ -400,8 +446,21 @@ const routes = [
     path: 'propiedades',
     title: 'Catálogo de Terrenos y Casas en Venta en Juliaca y Puno | Nexus Tour 360°',
     description: 'Explora lotes en preventa, terrenos solares y casas comerciales en venta en Juliaca con tour virtual 360°, precios actualizados y documentación verificada.',
+    image: DEFAULT_HOME_PORTADA,
     bodyHtml: buildCatalogoBodyHtml(),
     extraSchemas: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: 'Catálogo de Terrenos y Casas en Venta en Juliaca y Puno',
+        url: `${SITE_URL}/propiedades/`,
+        primaryImageOfPage: {
+          '@type': 'ImageObject',
+          url: homeOgUrl,
+          width: 1200,
+          height: 630
+        }
+      },
       buildItemListSchema(`${SITE_URL}/propiedades/`, 'Catálogo de Propiedades en Venta en Juliaca y Puno'),
       buildFaqSchema(buyerFaqs)
     ],
@@ -492,17 +551,21 @@ propiedadesActivas.forEach((prop) => {
 
 console.log(`🚀 Generando ${routes.length} subpáginas HTML estáticas con contenido completo para Google...`)
 
-routes.forEach((route) => {
+for (const route of routes) {
   const routeDir = path.join(distDir, route.path)
   if (!fs.existsSync(routeDir)) {
     fs.mkdirSync(routeDir, { recursive: true })
   }
 
+  const ogImageUrl = route.image
+    ? await generateOgJpg(route.image, route.path)
+    : homeOgUrl
+
   const customHtml = injectSeoIntoHtml(baseHtml, {
     title: route.title,
     description: route.description,
     canonicalUrl: `${SITE_URL}/${route.path}/`,
-    imageUrl: toAbsoluteImage(route.image),
+    imageUrl: ogImageUrl,
     ogType: route.ogType || 'website',
     bodyHtml: route.bodyHtml,
     extraSchemas: route.extraSchemas || []
@@ -511,7 +574,7 @@ routes.forEach((route) => {
   const targetFile = path.join(routeDir, 'index.html')
   fs.writeFileSync(targetFile, customHtml, 'utf-8')
   console.log(`  ✓ Creado: dist/${route.path}/index.html`)
-})
+}
 
 // 4. Generar sitemap.xml sincronizado automáticamente con rutas activas e imágenes oficiales
 const today = new Date().toISOString().split('T')[0]
