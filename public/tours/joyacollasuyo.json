@@ -78,9 +78,9 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          18.64,
-          -7.2,
-          0.88
+          18.51,
+          -7.5,
+          1.02
         ],
         "destino": "1796163038977_dji_20261201104010_0010_d",
         "texto": "VISTA DEL PROYECTO",
@@ -267,11 +267,11 @@
       {
         "tipo": "texto",
         "posicion": [
-          -4.07,
-          1.2,
-          -19.54
+          -9.51,
+          2.54,
+          -17.41
         ],
-        "texto": "JULIACA",
+        "texto": "LA CIUDAD DE JULIACA",
         "colorTexto": "#ffffff",
         "colorFondo": "#0f172a",
         "opacidad": 0.9,
@@ -292,9 +292,9 @@
       {
         "tipo": "texto",
         "posicion": [
-          19.38,
-          1.16,
-          -4.78
+          17.3,
+          0.92,
+          -9.99
         ],
         "texto": "SALIDA A AREQUIPA",
         "colorTexto": "#ffffff",
@@ -338,6 +338,54 @@
         "fontSize": 42,
         "fondoTransparente": true,
         "volumen3D": 4
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -9.45,
+          -0.43,
+          -17.62
+        ],
+        "destino": "_self",
+        "texto": "CEMENTERIO LA CAPILLA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 10
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.16,
+          -3.24,
+          4.75
+        ],
+        "destino": "_self",
+        "texto": "MERCADO COLLASUYO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 11
       }
     ],
     "heading": {
@@ -685,16 +733,16 @@
       {
         "tipo": "texto",
         "posicion": [
-          0.01,
-          -19.73,
-          -3.29
+          5.79,
+          -19.14,
+          -0.49
         ],
-        "texto": "PROYECTO DE PISTA AFIRMADA \"CONCRETO\"",
+        "texto": "CARRETERA JULIACA - ESQUEN TARIACHI  \"CONCRETO\"",
         "colorTexto": "#ffffff",
         "colorFondo": "#0f172a",
         "opacidad": 0.9,
-        "escala": 1.4,
-        "inclinacion": 0,
+        "escala": 1.3,
+        "inclinacion": -96,
         "posicionTipo": "piso",
         "escalaZoom": false,
         "sombra": true,
@@ -730,6 +778,29 @@
         "mostrarTextoSiempre": true,
         "fuente": "Montserrat",
         "fontSize": 13
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -6.57,
+          -9.78,
+          16.16
+        ],
+        "texto": "JIRON PARIHUANA",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.7,
+        "inclinacion": 79,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
       }
     ],
     "heading": {
@@ -1335,32 +1406,6 @@
         "colorTexto": "#af0808"
       },
       {
-        "tipo": "hotspot",
-        "posicion": [
-          19.45,
-          -4.5,
-          -1.2
-        ],
-        "destino": "1796163021232_dji_20261201103200_0001_d",
-        "texto": "ENTRADA",
-        "opacidad": 1,
-        "escala": 1,
-        "icono": "ArrowDown",
-        "color": "#23b007",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Unbounded",
-        "fondoTransparente": true,
-        "fontSize": 26,
-        "colorTexto": "#6d251d"
-      },
-      {
         "tipo": "texto",
         "posicion": [
           17.69,
@@ -1707,6 +1752,30 @@
         "mostrarTextoSiempre": true,
         "fuente": "Poppins",
         "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.64,
+          -3.77,
+          -0.44
+        ],
+        "destino": "1796163021232_dji_20261201103200_0001_d",
+        "texto": "ENTRADA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#45c20f",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 16
       }
     ],
     "heading": {
@@ -1949,15 +2018,15 @@
             -10.62
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
         "lote": "3",
-        "estado": "Disponible",
-        "precio": "$ 65,500",
+        "estado": "Vendido",
+        "precio": "$ 68,000",
         "area": "93.09 m²",
         "fijo": false
       },
@@ -1985,15 +2054,15 @@
             -7.53
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
         "lote": "2",
-        "estado": "Disponible",
-        "precio": "$ 70,500",
+        "estado": "Vendido",
+        "precio": "$ 75,000",
         "area": "109.25 m²",
         "fijo": false
       },
@@ -2021,15 +2090,15 @@
             -7.53
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
         "lote": "1",
-        "estado": "Disponible",
-        "precio": "$ 85,500",
+        "estado": "Vendido",
+        "precio": "$ 88,500",
         "area": "123.35 m²",
         "fijo": false
       },
@@ -2237,14 +2306,14 @@
             -2.94
           ]
         ],
-        "color": "#f97316",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
         "lote": "9",
-        "estado": "Financiado",
+        "estado": "Disponible",
         "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
@@ -2273,14 +2342,14 @@
             -2.69
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
         "lote": "10",
-        "estado": "Reservado",
+        "estado": "Disponible",
         "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
@@ -2297,7 +2366,7 @@
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -2312,16 +2381,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -19.62,
-          -3.83,
-          -0.55
+          -19.59,
+          -3.94,
+          -0.79
         ],
         "destino": "1796163028858_dji_20261201103626_0004_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.9,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -2336,16 +2405,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -19.89,
-          -2.04,
-          -0.56
+          -19.92,
+          -1.57,
+          -0.83
         ],
         "destino": "1796163036453_dji_20261201103906_0006_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.8,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -2381,15 +2450,15 @@
             4.32
           ]
         ],
-        "color": "#eab308",
+        "color": "#ef4444",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "1",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Vendido",
+        "precio": "$ 78,000",
         "area": "126.78 m²",
         "fijo": false
       },
@@ -2417,15 +2486,15 @@
             7.99
           ]
         ],
-        "color": "#eab308",
+        "color": "#ef4444",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "2",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Vendido",
+        "precio": "$ 76,000",
         "area": "146.05 m²",
         "fijo": false
       },
@@ -2453,15 +2522,15 @@
             10.89
           ]
         ],
-        "color": "#eab308",
+        "color": "#ef4444",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "3",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Vendido",
+        "precio": "$ 82,000",
         "area": "165.43 m²",
         "fijo": false
       },
@@ -2489,15 +2558,15 @@
             13.08
           ]
         ],
-        "color": "#eab308",
+        "color": "#ef4444",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "4",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Vendido",
+        "precio": "$ 88,000",
         "area": "183.06 m²",
         "fijo": false
       },
@@ -2525,15 +2594,15 @@
             4.35
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "5",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Disponible",
+        "precio": "$ 41,000",
         "area": "145.32 m²",
         "fijo": false
       },
@@ -2561,15 +2630,15 @@
             4.69
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "6",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Disponible",
+        "precio": "$ 41,500",
         "area": "149.19 m²",
         "fijo": false
       },
@@ -2597,15 +2666,15 @@
             4.94
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "7",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Disponible",
+        "precio": "$ 42,000",
         "area": "153.05 m²",
         "fijo": false
       },
@@ -2633,15 +2702,15 @@
             4.83
           ]
         ],
-        "color": "#eab308",
+        "color": "#ef4444",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "8",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Vendido",
+        "precio": "$ 42,500",
         "area": "156.66 m²",
         "fijo": false
       },
@@ -2669,15 +2738,15 @@
             4.46
           ]
         ],
-        "color": "#eab308",
+        "color": "#ef4444",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "9",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Vendido",
+        "precio": "$ 43,000",
         "area": "160.09 m²",
         "fijo": false
       },
@@ -2705,15 +2774,15 @@
             3.81
           ]
         ],
-        "color": "#eab308",
+        "color": "#ef4444",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "10",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Vendido",
+        "precio": "$ 43,500",
         "area": "163.53 m²",
         "fijo": false
       },
@@ -2741,22 +2810,214 @@
             3.23
           ]
         ],
-        "color": "#eab308",
+        "color": "#ef4444",
         "opacidad": 0.45,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "A",
         "lote": "11",
-        "estado": "Reservado",
-        "precio": "",
+        "estado": "Vendido",
+        "precio": "$ 43,000",
         "area": "160.82 m²",
         "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            -11.15,
+            -9.84,
+            13.38
+          ],
+          [
+            -12.81,
+            -9.46,
+            12.11
+          ],
+          [
+            -16.05,
+            -11.74,
+            2.12
+          ],
+          [
+            -14.63,
+            -13.38,
+            2.66
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "A",
+        "lote": "12",
+        "estado": "Disponible",
+        "precio": "$ 42,000",
+        "area": "152.11 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            -14.07,
+            -9.09,
+            10.92
+          ],
+          [
+            -16.86,
+            -10.6,
+            1.85
+          ],
+          [
+            -16.1,
+            -11.69,
+            2.08
+          ],
+          [
+            -12.85,
+            -9.47,
+            12.04
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "A",
+        "lote": "13",
+        "estado": "Disponible",
+        "precio": "$ 41,000",
+        "area": "145.08 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.1,
+          4.94,
+          3.28
+        ],
+        "destino": "1796163038977_dji_20261201104010_0010_d",
+        "texto": "VISTA PANORAMICA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#45c20f",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne"
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -12.34,
+          0.97,
+          -15.71
+        ],
+        "texto": "URBANIZACION COLLASUYO",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 29,
+        "fondoTransparente": true,
+        "volumen3D": 3
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          3.5,
+          1.08,
+          19.66
+        ],
+        "destino": "_self",
+        "texto": "PRADERAS DEL INCA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 29,
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.14,
+          -5.76,
+          0.7
+        ],
+        "destino": "1796163021232_dji_20261201103200_0001_d",
+        "texto": "VISTA FRONTAL DEL\nPROYECTO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#45c20f",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 14
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -0.03,
+          -19.99,
+          0.49
+        ],
+        "texto": "JIRON PARIHUANA",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.8,
+        "inclinacion": 0,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
       }
     ],
     "heading": {
-      "x": -76,
-      "y": 96
+      "x": -85,
+      "y": -180
     },
     "norteMagnetico": 0,
     "filtro": "drone_cielo_azul",
@@ -2793,16 +3054,16 @@
             -3.77
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
-        "lote": "18",
-        "estado": "Disponible",
-        "precio": "$ 31,500",
-        "area": "125.61 m²",
+        "lote": "17",
+        "estado": "Vendido",
+        "precio": "$ 35,500",
+        "area": "90.00 m²",
         "fijo": false,
         "mostrarRelleno": true
       },
@@ -2836,9 +3097,9 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
-        "lote": "17",
+        "lote": "16",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -2872,9 +3133,9 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
-        "lote": "16",
+        "lote": "15",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -2908,9 +3169,9 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
-        "lote": "15",
+        "lote": "14",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -2944,9 +3205,9 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
-        "lote": "14",
+        "lote": "13",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -2980,9 +3241,9 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
-        "lote": "13",
+        "lote": "12",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3010,15 +3271,15 @@
             -2.89
           ]
         ],
-        "color": "#ef4444",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
-        "lote": "12",
-        "estado": "Vendido",
-        "precio": "$ 27,000",
+        "lote": "11",
+        "estado": "Disponible",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3052,9 +3313,9 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "B",
-        "lote": "11",
+        "lote": "10",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3070,7 +3331,7 @@
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -3085,16 +3346,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -18.63,
-          -7.27,
-          -0.34
+          -18.3,
+          -8.07,
+          -0.4
         ],
         "destino": "1796163028858_dji_20261201103626_0004_d",
         "texto": "  ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 1.3,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -3110,15 +3371,15 @@
         "tipo": "hotspot",
         "posicion": [
           -19.66,
-          -3.67,
-          -0.45
+          -3.62,
+          -0.52
         ],
         "destino": "1796163031393_dji_20261201103746_0005_d",
         "texto": "  ",
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -3133,16 +3394,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -19.87,
-          -2.22,
-          -0.47
+          -19.91,
+          -1.76,
+          -0.58
         ],
         "destino": "1796163041419_dji_20261201104031_0007_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.8,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -3153,11 +3414,299 @@
         "mostrarTextoSiempre": true,
         "fuente": "Montserrat",
         "fondoTransparente": true
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            0.01,
+            -12.33,
+            15.75
+          ],
+          [
+            -3.75,
+            -12.23,
+            15.37
+          ],
+          [
+            -11,
+            -16.36,
+            3.39
+          ],
+          [
+            -6.8,
+            -18.41,
+            3.86
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "A",
+        "lote": "19",
+        "estado": "Disponible",
+        "precio": "$ 55,000",
+        "area": "202.41 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            3.82,
+            -12.04,
+            15.51
+          ],
+          [
+            -0.04,
+            -12.35,
+            15.73
+          ],
+          [
+            -6.84,
+            -18.4,
+            3.83
+          ],
+          [
+            -1.16,
+            -19.48,
+            4.37
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "A",
+        "lote": "18",
+        "estado": "Disponible",
+        "precio": "$ 41,000",
+        "area": "144.84 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            6.91,
+            -11.51,
+            14.83
+          ],
+          [
+            3.81,
+            -12.11,
+            15.46
+          ],
+          [
+            -1.16,
+            -19.52,
+            4.21
+          ],
+          [
+            4.22,
+            -19.05,
+            4.38
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "A",
+        "lote": "17",
+        "estado": "Disponible",
+        "precio": "$ 41,000",
+        "area": "144.47 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            9.82,
+            -10.63,
+            13.81
+          ],
+          [
+            6.9,
+            -11.45,
+            14.88
+          ],
+          [
+            4.21,
+            -19.05,
+            4.42
+          ],
+          [
+            9.09,
+            -17.3,
+            4.26
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "A",
+        "lote": "16",
+        "estado": "Disponible",
+        "precio": "$ 41,000",
+        "area": "143.89 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            12.49,
+            -15.15,
+            3.82
+          ],
+          [
+            12.2,
+            -9.53,
+            12.66
+          ],
+          [
+            9.84,
+            -10.61,
+            13.81
+          ],
+          [
+            9.08,
+            -17.32,
+            4.17
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "A",
+        "lote": "15",
+        "estado": "Disponible",
+        "precio": "$ 41,000",
+        "area": "143.30 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            14.87,
+            -12.93,
+            3.43
+          ],
+          [
+            13.79,
+            -8.61,
+            11.65
+          ],
+          [
+            12.27,
+            -9.53,
+            12.59
+          ],
+          [
+            12.48,
+            -15.16,
+            3.8
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "A",
+        "lote": "14",
+        "estado": "Disponible",
+        "precio": "$ 41,000",
+        "area": "143.39 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.18,
+          3.4,
+          4.55
+        ],
+        "destino": "1796163038977_dji_20261201104010_0010_d",
+        "texto": "VISTA PANORAMICA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#45c20f",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 14,
+        "fondoTransparente": false
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          3.4,
+          -19.68,
+          1.09
+        ],
+        "texto": "JIRON PARIHUANA",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.9,
+        "inclinacion": -76,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true,
+        "rotacion": 16
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -13.74,
+          -14.49,
+          1.19
+        ],
+        "texto": "JIRON CHULPASI",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.7,
+        "inclinacion": 11,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
       }
     ],
     "heading": {
-      "x": -87,
-      "y": 101
+      "x": -85,
+      "y": -91
     },
     "norteMagnetico": 0,
     "filtro": "drone_cielo_azul",
@@ -3202,7 +3751,7 @@
         "manzana": "D",
         "lote": "1",
         "estado": "Disponible",
-        "precio": "$ 29,500",
+        "precio": "$ 35,000",
         "area": "102.74 m²",
         "fijo": false
       },
@@ -3238,7 +3787,7 @@
         "manzana": "D",
         "lote": "2",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3274,7 +3823,7 @@
         "manzana": "D",
         "lote": "3",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3302,15 +3851,15 @@
             -3.86
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "D",
         "lote": "4",
-        "estado": "Disponible",
-        "precio": "$ 27,000",
+        "estado": "Vendido",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3338,15 +3887,15 @@
             -3.81
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "D",
         "lote": "5",
-        "estado": "Disponible",
-        "precio": "$ 27,000",
+        "estado": "Vendido",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3374,15 +3923,15 @@
             -3.55
           ]
         ],
-        "color": "#eab308",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "D",
         "lote": "6",
-        "estado": "Reservado",
-        "precio": "$ 27,000",
+        "estado": "Vendido",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3418,7 +3967,7 @@
         "manzana": "D",
         "lote": "7",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3454,7 +4003,7 @@
         "manzana": "D",
         "lote": "8",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3490,7 +4039,7 @@
         "manzana": "D",
         "lote": "9",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3526,7 +4075,7 @@
         "manzana": "D",
         "lote": "10",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3562,7 +4111,7 @@
         "manzana": "D",
         "lote": "11",
         "estado": "Disponible",
-        "precio": "$ 27,000",
+        "precio": "$ 27,500",
         "area": "90.00 m²",
         "fijo": false
       },
@@ -3598,7 +4147,7 @@
         "manzana": "D",
         "lote": "12",
         "estado": "Disponible",
-        "precio": "$ 32,000",
+        "precio": "$ 32,500",
         "area": "113.46 m²",
         "fijo": false
       },
@@ -3632,9 +4181,9 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "C",
-        "lote": "1",
+        "lote": "2",
         "estado": "Disponible",
-        "precio": "$ 40,500",
+        "precio": "$ 41,500",
         "area": "120.00 m²",
         "fijo": false
       },
@@ -3668,9 +4217,9 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "C",
-        "lote": "2",
+        "lote": "3",
         "estado": "Disponible",
-        "precio": "$ 34,500",
+        "precio": "$ 35,500",
         "area": "120.00 m²",
         "fijo": false
       },
@@ -3698,16 +4247,16 @@
             3.73
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "C",
-        "lote": "3",
-        "estado": "Disponible",
+        "lote": "4",
+        "estado": "Vendido",
         "precio": "$ 37,500",
-        "area": "120.00 m²",
+        "area": "122.75 m²",
         "fijo": false
       },
       {
@@ -3740,10 +4289,10 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "C",
-        "lote": "4",
+        "lote": "1",
         "estado": "Disponible",
         "precio": "$ 26,500",
-        "area": "122.75 m²",
+        "area": "120.00 m²",
         "fijo": false
       },
       {
@@ -3770,14 +4319,14 @@
             12.73
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "C",
         "lote": "5",
-        "estado": "Disponible",
+        "estado": "Vendido",
         "precio": "$ 34,500",
         "area": "100.52 m²",
         "fijo": false
@@ -3806,14 +4355,14 @@
             11.84
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "C",
         "lote": "6",
-        "estado": "Reservado",
+        "estado": "Disponible",
         "precio": "$ 31,500",
         "area": "100.51 m²",
         "fijo": false
@@ -3842,14 +4391,14 @@
             10.89
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "C",
         "lote": "7",
-        "estado": "Reservado",
+        "estado": "Disponible",
         "precio": "$ 35,500",
         "area": "100.50 m²",
         "fijo": false
@@ -3878,14 +4427,14 @@
             12.74
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "C",
         "lote": "8",
-        "estado": "Disponible",
+        "estado": "Vendido",
         "precio": "$ 26,500",
         "area": "98.30 m²",
         "fijo": false
@@ -3936,9 +4485,9 @@
         "destino": "1796163023769_dji_20261201103400_0002_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.8,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -3953,16 +4502,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          18.64,
-          -7.25,
-          -0.12
+          18.54,
+          -7.5,
+          -0.17
         ],
         "destino": "1796163026277_dji_20261201103511_0003_d",
         "texto": " ",
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -3986,7 +4535,7 @@
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -4001,16 +4550,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -19.79,
-          -2.82,
-          0.49
+          -19.74,
+          -3.13,
+          0.62
         ],
         "destino": "1796163041419_dji_20261201104031_0007_d",
         "texto": "  ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.8,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -4021,11 +4570,180 @@
         "mostrarTextoSiempre": true,
         "fuente": "Montserrat",
         "fondoTransparente": true
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -4.63,
+          1.04,
+          -19.43
+        ],
+        "texto": "URBANIZACION COLLASUYO",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 27,
+        "fondoTransparente": true,
+        "volumen3D": 4
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          3.5,
+          1.07,
+          19.66
+        ],
+        "destino": "_self",
+        "texto": "PRADERAS DEL INCA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 33,
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          18.97,
+          3.22,
+          -5.46
+        ],
+        "destino": "1796163038977_dji_20261201104010_0010_d",
+        "texto": "VISTA PANORAMICA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#45c20f",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat"
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.42,
+          2.57,
+          4.03
+        ],
+        "destino": "1796163038977_dji_20261201104010_0010_d",
+        "texto": "VISTA PANORAMICA ",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#45c20f",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 15
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -2.66,
+          -19.8,
+          0.97
+        ],
+        "texto": "JIRON PARIHUANA",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.9,
+        "inclinacion": 71,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "rotacion": 0,
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -18.03,
+          -8.62,
+          0.79
+        ],
+        "texto": "JIRON AYMARAES",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.5,
+        "inclinacion": 17,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true,
+        "rotacion": 29
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          17.28,
+          -10.04,
+          0.7
+        ],
+        "texto": "JIRON CHULPASI",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.7,
+        "inclinacion": 24,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true,
+        "rotacion": 16
       }
     ],
     "heading": {
-      "x": -66,
-      "y": 106
+      "x": -84,
+      "y": 177
     },
     "norteMagnetico": 0,
     "filtro": "drone_cielo_azul",
@@ -4068,10 +4786,10 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
-        "lote": "1",
+        "lote": "8",
         "estado": "Disponible",
         "precio": "$ 27,000",
-        "area": "114.95 m²",
+        "area": "100.49 m²",
         "fijo": false
       },
       {
@@ -4098,16 +4816,16 @@
             14.64
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.3,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
-        "lote": "2",
-        "estado": "Reservado",
+        "lote": "7",
+        "estado": "Disponible",
         "precio": "$ 27,000",
-        "area": "104.41 m²",
+        "area": "108.87 m²",
         "fijo": false
       },
       {
@@ -4140,10 +4858,10 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
-        "lote": "3",
+        "lote": "6",
         "estado": "Disponible",
         "precio": "$ 27,000",
-        "area": "103.91 m²",
+        "area": "119.14 m²",
         "fijo": false
       },
       {
@@ -4176,10 +4894,10 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
-        "lote": "4",
+        "lote": "5",
         "estado": "Disponible",
-        "precio": "$ 35,500",
-        "area": "98.63 m²",
+        "precio": "$ 37,500",
+        "area": "108.87 m²",
         "fijo": false
       },
       {
@@ -4212,10 +4930,10 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
-        "lote": "5",
+        "lote": "4",
         "estado": "Disponible",
-        "precio": "$ 31,500",
-        "area": "108.87 m²",
+        "precio": "$ 32,500",
+        "area": "98.63 m²",
         "fijo": false
       },
       {
@@ -4248,10 +4966,10 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
-        "lote": "6",
+        "lote": "3",
         "estado": "Disponible",
-        "precio": "$ 35,500",
-        "area": "119.14 m²",
+        "precio": "$ 32,500",
+        "area": "103.91 m²",
         "fijo": false
       },
       {
@@ -4284,10 +5002,10 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
-        "lote": "7",
+        "lote": "2",
         "estado": "Disponible",
-        "precio": "$ 31,500",
-        "area": "108.87 m²",
+        "precio": "$ 32,500",
+        "area": "104.41 m²",
         "fijo": false
       },
       {
@@ -4314,16 +5032,16 @@
             3.14
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
-        "lote": "8",
-        "estado": "Disponible",
-        "precio": "$ 35,500",
-        "area": "100.49 m²",
+        "lote": "1",
+        "estado": "Vendido",
+        "precio": "$ 37,500",
+        "area": "114.95 m²",
         "fijo": false
       },
       {
@@ -4356,10 +5074,10 @@
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
-        "lote": "9",
+        "lote": "11",
         "estado": "Disponible",
         "precio": "$ 25,500",
-        "area": "103.70 m²",
+        "area": "74.30 m²",
         "fijo": false
       },
       {
@@ -4386,14 +5104,14 @@
             12.19
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
         "lote": "10",
-        "estado": "Reservado",
+        "estado": "Disponible",
         "precio": "$ 25,500",
         "area": "103.62 m²",
         "fijo": false
@@ -4427,16 +5145,16 @@
             13.66
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "E",
-        "lote": "11",
-        "estado": "Reservado",
+        "lote": "9",
+        "estado": "Disponible",
         "precio": "$ 20,000",
-        "area": "74.30 m²",
+        "area": "103.70 m²",
         "fijo": false,
         "mostrarEtiqueta": true
       },
@@ -4464,14 +5182,14 @@
             -4.06
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "F",
         "lote": "1",
-        "estado": "Disponible",
+        "estado": "Vendido",
         "precio": "$ 29,500",
         "area": "88.49 m²",
         "fijo": false
@@ -4500,14 +5218,14 @@
             -4
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "F",
         "lote": "2",
-        "estado": "Disponible",
+        "estado": "Vendido",
         "precio": "$ 26,500",
         "area": "90.00 m²",
         "fijo": false
@@ -4536,14 +5254,14 @@
             -3.9
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "F",
         "lote": "3",
-        "estado": "Disponible",
+        "estado": "Vendido",
         "precio": "$ 26,500",
         "area": "90.00 m²",
         "fijo": false
@@ -4644,14 +5362,14 @@
             -3.02
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "F",
         "lote": "6",
-        "estado": "Reservado",
+        "estado": "Disponible",
         "precio": "$ 26,500",
         "area": "90.00 m²",
         "fijo": false
@@ -4659,16 +5377,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          19.77,
-          -3,
-          -0.2
+          19.75,
+          -3.17,
+          -0.25
         ],
         "destino": "1796163023769_dji_20261201103400_0002_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.9,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -4692,7 +5410,7 @@
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -4707,16 +5425,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -17.39,
-          -9.87,
-          0.42
+          -17.03,
+          -10.47,
+          0.71
         ],
         "destino": "1796163036453_dji_20261201103906_0006_d",
         "texto": " ",
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -4731,22 +5449,189 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -19.33,
-          -5.11,
-          0.64
+          -19.19,
+          -5.62,
+          0.38
         ],
         "destino": "1796163041419_dji_20261201104031_0007_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.9,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
         "sombra": true,
         "fijo": false,
         "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          4.28,
+          1.44,
+          19.48
+        ],
+        "destino": "_self",
+        "texto": "PRADERAS DEL INCA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Outfit",
+        "fontSize": 34,
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -5.36,
+          1.56,
+          -19.21
+        ],
+        "texto": "URBANIZACION COLLASUYO",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 32,
+        "fondoTransparente": true,
+        "volumen3D": 3
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.5,
+          4.12,
+          -1.65
+        ],
+        "destino": "1796163038977_dji_20261201104010_0010_d",
+        "texto": "VISTA PANORAMICA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#45c20f",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.55,
+          1.01,
+          4.12
+        ],
+        "destino": "1796163038977_dji_20261201104010_0010_d",
+        "texto": "VISTA PANORAMICA ",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#45c20f",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 14
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -0.83,
+          -19.96,
+          0.88
+        ],
+        "texto": "JIRON PARIHUANA",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.9,
+        "inclinacion": 43,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -8.52,
+          -13.99,
+          11.48
+        ],
+        "texto": "JIRON CHINIPILCOS",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.6,
+        "inclinacion": -32,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          13.77,
+          -14.41,
+          1.71
+        ],
+        "texto": "JIRON AYMARAES",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.9,
+        "inclinacion": 29,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
         "cursiva": false,
         "mostrarTextoSiempre": true,
         "fuente": "Montserrat",
@@ -4792,14 +5677,14 @@
             -11.54
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "F",
         "lote": "7",
-        "estado": "Reservado",
+        "estado": "Disponible",
         "precio": "$ 26,000",
         "area": "90.00 m²",
         "fijo": false
@@ -5008,15 +5893,15 @@
             3.81
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "G",
         "lote": "1",
-        "estado": "Disponible",
-        "precio": "$ 38,500",
+        "estado": "Vendido",
+        "precio": "$ 40,000",
         "area": "120.05 m²",
         "fijo": false
       },
@@ -5044,15 +5929,15 @@
             4.18
           ]
         ],
-        "color": "#22c55e",
+        "color": "#ef4444",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "G",
         "lote": "2",
-        "estado": "Disponible",
-        "precio": "$ 35,500",
+        "estado": "Vendido",
+        "precio": "$ 36,000",
         "area": "120.05 m²",
         "fijo": false
       },
@@ -5080,15 +5965,15 @@
             4.44
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "G",
         "lote": "3",
-        "estado": "Reservado",
-        "precio": "$ 32,500",
+        "estado": "Disponible",
+        "precio": "$ 36,000",
         "area": "106.72 m²",
         "fijo": false
       },
@@ -5096,9 +5981,9 @@
         "tipo": "poligono",
         "vertices": [
           [
-            4.49,
-            -13.21,
-            14.33
+            4.48,
+            -13.16,
+            14.38
           ],
           [
             1.19,
@@ -5124,7 +6009,7 @@
         "manzana": "G",
         "lote": "4",
         "estado": "Disponible",
-        "precio": "$ 35,500",
+        "precio": "$ 36,000",
         "area": "120.33 m²",
         "fijo": false
       },
@@ -5152,31 +6037,31 @@
             4.29
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.3,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "G",
         "lote": "5",
-        "estado": "Reservado",
-        "precio": "$ 38,500",
+        "estado": "Disponible",
+        "precio": "$ 40,000",
         "area": "120.00 m²",
         "fijo": false
       },
       {
         "tipo": "hotspot",
         "posicion": [
-          -17.06,
-          -10.43,
-          0.28
+          -16.3,
+          -11.58,
+          -0.55
         ],
         "destino": "1796163041419_dji_20261201104031_0007_d",
         "texto": " ",
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -5191,16 +6076,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          17.59,
-          -9.49,
-          0.8
+          17.31,
+          -10.01,
+          0.63
         ],
         "destino": "1796163031393_dji_20261201103746_0005_d",
         "texto": " ",
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -5215,16 +6100,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          19.53,
-          -4.29,
-          0.51
+          19.4,
+          -4.84,
+          0.62
         ],
         "destino": "1796163028858_dji_20261201103626_0004_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.8,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -5239,22 +6124,369 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          19.9,
-          -1.99,
-          0.43
+          19.84,
+          -2.44,
+          0.6
         ],
         "destino": "1796163023769_dji_20261201103400_0002_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.7,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
         "sombra": true,
         "fijo": false,
         "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            5.85,
+            -11.72,
+            15.11
+          ],
+          [
+            -1.05,
+            -12.1,
+            15.89
+          ],
+          [
+            -2.23,
+            -13.52,
+            14.57
+          ],
+          [
+            5.62,
+            -12.94,
+            14.18
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "E",
+        "lote": "6",
+        "estado": "Disponible",
+        "precio": "$ 27,000",
+        "area": "119.14 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            6,
+            -10.49,
+            15.94
+          ],
+          [
+            0.06,
+            -10.79,
+            16.84
+          ],
+          [
+            -1.08,
+            -12.13,
+            15.87
+          ],
+          [
+            5.86,
+            -11.71,
+            15.12
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "E",
+        "lote": "7",
+        "estado": "Disponible",
+        "precio": "$ 27,000",
+        "area": "108.87 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            6.11,
+            -9.44,
+            16.54
+          ],
+          [
+            0.88,
+            -9.77,
+            17.43
+          ],
+          [
+            0.05,
+            -10.79,
+            16.84
+          ],
+          [
+            6.03,
+            -10.5,
+            15.92
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "E",
+        "lote": "8",
+        "estado": "Disponible",
+        "precio": "$ 27,000",
+        "area": "100.49 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            11.51,
+            -9.44,
+            13.36
+          ],
+          [
+            5.94,
+            -11.1,
+            15.54
+          ],
+          [
+            5.64,
+            -12.94,
+            14.17
+          ],
+          [
+            11.82,
+            -10.66,
+            12.1
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "E",
+        "lote": "10",
+        "estado": "Disponible",
+        "precio": "$ 25,500",
+        "area": "103.62 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            11.23,
+            -8.45,
+            14.23
+          ],
+          [
+            6.12,
+            -9.45,
+            16.53
+          ],
+          [
+            5.95,
+            -11.1,
+            15.54
+          ],
+          [
+            11.53,
+            -9.45,
+            13.33
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "E",
+        "lote": "9",
+        "estado": "Disponible",
+        "precio": "$ 20,000",
+        "area": "103.70 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          4.65,
+          1.48,
+          19.39
+        ],
+        "destino": "_self",
+        "texto": "PRADERAS DEL INCA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#f59e0b",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Outfit",
+        "fontSize": 35,
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -6.68,
+          1.33,
+          -18.8
+        ],
+        "texto": "URBANIZACION COLLASUYO",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fontSize": 35,
+        "fondoTransparente": true,
+        "volumen3D": 3
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          19.66,
+          1.92,
+          -3.12
+        ],
+        "destino": "1796163038977_dji_20261201104010_0010_d",
+        "texto": "VISTA PANORAMICA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#45c20f",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 14
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -19.73,
+          0.63,
+          3.24
+        ],
+        "destino": "1796163038977_dji_20261201104010_0010_d",
+        "texto": "FINAL DEL PROYECTO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#45c20f",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 14
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -0.01,
+          -19.99,
+          0.57
+        ],
+        "texto": "JIRON PARIHUANA",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.9,
+        "inclinacion": 0,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -11.69,
+          -16.08,
+          2.2
+        ],
+        "texto": "JIRON TAQUILE",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.7,
+        "inclinacion": 7,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          13.93,
+          -10.7,
+          9.56
+        ],
+        "texto": "JIRON CHINIPILCOS",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.5,
+        "inclinacion": 55,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
         "cursiva": false,
         "mostrarTextoSiempre": true,
         "fuente": "Montserrat",
@@ -5262,8 +6494,8 @@
       }
     ],
     "heading": {
-      "x": -85,
-      "y": 122
+      "x": -61,
+      "y": -179
     },
     "norteMagnetico": 0,
     "filtro": "drone_cielo_azul",
@@ -5668,7 +6900,7 @@
         "manzana": "I",
         "lote": "1",
         "estado": "Disponible",
-        "precio": "$ 28,500",
+        "precio": "$ 29,500",
         "area": "90.90 m²",
         "fijo": false
       },
@@ -5712,9 +6944,9 @@
         "tipo": "poligono",
         "vertices": [
           [
-            -7.77,
-            -14.29,
-            -11.64
+            -4.52,
+            -15.18,
+            -12.21
           ],
           [
             -0.91,
@@ -5727,46 +6959,36 @@
             -3.74
           ],
           [
-            -4.39,
-            -19.17,
-            -3.65
-          ],
-          [
-            -3.9,
-            -18.35,
-            -6.93
-          ],
-          [
-            -8.5,
-            -17,
-            -6.24
+            -5.08,
+            -18.99,
+            -3.66
           ]
         ],
-        "color": "#eab308",
+        "color": "#22c55e",
         "opacidad": 0.25,
         "colorBorde": "#ffffff",
         "grosorBorde": 2,
         "texto": "Lote 1",
         "manzana": "I",
         "lote": "3",
-        "estado": "Reservado",
+        "estado": "Disponible",
         "precio": "$ 25,000",
-        "area": "143.90 m²",
+        "area": "90.00 m²",
         "fijo": false
       },
       {
         "tipo": "hotspot",
         "posicion": [
-          17.19,
-          -10.23,
-          0.01
+          16.53,
+          -11.26,
+          0.03
         ],
         "destino": "1796163036453_dji_20261201103906_0006_d",
         "texto": " ",
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -5781,16 +7003,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          19.16,
-          -5.73,
-          -0.07
+          19.03,
+          -6.16,
+          0.17
         ],
         "destino": "1796163031393_dji_20261201103746_0005_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.9,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -5806,15 +7028,15 @@
         "tipo": "hotspot",
         "posicion": [
           19.7,
-          -3.46,
-          -0.15
+          -3.43,
+          0.01
         ],
         "destino": "1796163028858_dji_20261201103626_0004_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.8,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -5829,16 +7051,16 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          19.92,
-          -1.76,
-          -0.1
+          19.91,
+          -1.85,
+          -0.02
         ],
         "destino": "1796163028858_dji_20261201103626_0004_d",
         "texto": " ",
         "opacidad": 1,
-        "escala": 1,
+        "escala": 0.7,
         "icono": "Camera",
-        "color": "#f59e0b",
+        "color": "#45c20f",
         "inclinacion": 0,
         "posicionTipo": "2d",
         "escalaZoom": false,
@@ -5853,12 +7075,12 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          19.13,
-          5.84,
-          -0.16
+          19.43,
+          4.36,
+          -1.83
         ],
         "destino": "1796163038977_dji_20261201104010_0010_d",
-        "texto": "VISTA AEREA DE \nLA  RESIDENCIAL",
+        "texto": "VISTA PANORAMICA",
         "opacidad": 1,
         "escala": 1,
         "icono": "Camera",
@@ -5872,11 +7094,167 @@
         "cursiva": false,
         "mostrarTextoSiempre": true,
         "fuente": "Montserrat"
+      },
+      {
+        "tipo": "poligono",
+        "vertices": [
+          [
+            -8.92,
+            -17.56,
+            -3.46
+          ],
+          [
+            -7.71,
+            -14.3,
+            -11.67
+          ],
+          [
+            -4.51,
+            -15.21,
+            -12.18
+          ],
+          [
+            -5.06,
+            -19.01,
+            -3.61
+          ]
+        ],
+        "color": "#22c55e",
+        "opacidad": 0.25,
+        "colorBorde": "#ffffff",
+        "grosorBorde": 2,
+        "texto": "Lote 1",
+        "manzana": "I",
+        "lote": "4",
+        "estado": "Disponible",
+        "precio": "$ 22,000",
+        "area": "80.29 m²",
+        "fijo": false
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          -18.54,
+          -7.47,
+          -0.69
+        ],
+        "destino": "1796875716283_dji_20261207102633_0012_d_5583",
+        "texto": "VISTA FINAL DEL \nPROYECTO",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "Camera",
+        "color": "#3cbe04",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": false,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Outfit"
+      },
+      {
+        "tipo": "hotspot",
+        "posicion": [
+          8.46,
+          1.59,
+          18.05
+        ],
+        "destino": "_self",
+        "texto": "PRADERAS DEL INCA",
+        "opacidad": 1,
+        "escala": 1,
+        "icono": "ArrowDown",
+        "color": "#e9b90c",
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Syne",
+        "fontSize": 28,
+        "fondoTransparente": true,
+        "rotacion": 0
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -4.55,
+          0.32,
+          -19.47
+        ],
+        "texto": "URBANIZACION COLLASUYO",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1,
+        "inclinacion": 0,
+        "posicionTipo": "2d",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true,
+        "fontSize": 28,
+        "volumen3D": 6
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          -4.78,
+          -19.33,
+          1.87
+        ],
+        "texto": "JIRON PARIHUANA",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.9,
+        "inclinacion": 69,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
+      },
+      {
+        "tipo": "texto",
+        "posicion": [
+          13.51,
+          -14.61,
+          2.04
+        ],
+        "texto": "JIRON TAQUILE",
+        "colorTexto": "#ffffff",
+        "colorFondo": "#0f172a",
+        "opacidad": 0.9,
+        "escala": 1.6,
+        "inclinacion": 29,
+        "posicionTipo": "piso",
+        "escalaZoom": false,
+        "sombra": true,
+        "fijo": false,
+        "negrita": true,
+        "cursiva": false,
+        "mostrarTextoSiempre": true,
+        "fuente": "Montserrat",
+        "fondoTransparente": true
       }
     ],
     "heading": {
-      "x": -66,
-      "y": -111
+      "x": -79,
+      "y": 172
     },
     "norteMagnetico": 0,
     "filtro": "drone_cielo_azul",

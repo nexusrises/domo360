@@ -61,10 +61,10 @@ export default function Bio() {
     luzArriba && luzAbajo
       ? 'both'
       : luzArriba
-      ? 'up'
-      : luzAbajo
-      ? 'down'
-      : 'off';
+        ? 'up'
+        : luzAbajo
+          ? 'down'
+          : 'off';
 
   useEffect(() => {
     document.title = 'Angel Tour 360° | Asesor Inmobiliario & Tours Virtuales 360°';
@@ -142,22 +142,19 @@ export default function Bio() {
 
   return (
     <div
-      className={`min-h-screen w-full transition-colors duration-500 relative flex flex-col items-center justify-between px-4 py-7 sm:py-10 bg-transparent ${
-        isDark
-          ? 'text-white selection:bg-cyan-500 selection:text-black'
-          : 'text-slate-900 selection:bg-cyan-500 selection:text-white'
-      }`}
+      className={`min-h-screen w-full transition-colors duration-500 relative flex flex-col items-center justify-between px-4 py-7 sm:py-10 bg-transparent ${isDark
+        ? 'text-white selection:bg-cyan-500 selection:text-black'
+        : 'text-slate-900 selection:bg-cyan-500 selection:text-white'
+        }`}
     >
       {/* Luces de fondo ambientadas sutiles que complementan las líneas topográficas */}
       <div
-        className={`fixed top-[-10%] left-1/2 -translate-x-1/2 w-[550px] h-[550px] rounded-full blur-[140px] pointer-events-none transition-opacity duration-700 -z-10 ${
-          isDark ? 'bg-cyan-500/10 opacity-100' : 'bg-sky-400/15 opacity-80'
-        }`}
+        className={`fixed top-[-10%] left-1/2 -translate-x-1/2 w-[550px] h-[550px] rounded-full blur-[140px] pointer-events-none transition-opacity duration-700 -z-10 ${isDark ? 'bg-cyan-500/10 opacity-100' : 'bg-sky-400/15 opacity-80'
+          }`}
       />
       <div
-        className={`fixed bottom-[-10%] right-[-10%] w-[450px] h-[450px] rounded-full blur-[140px] pointer-events-none transition-opacity duration-700 -z-10 ${
-          isDark ? 'bg-purple-600/10 opacity-100' : 'bg-purple-400/10 opacity-60'
-        }`}
+        className={`fixed bottom-[-10%] right-[-10%] w-[450px] h-[450px] rounded-full blur-[140px] pointer-events-none transition-opacity duration-700 -z-10 ${isDark ? 'bg-purple-600/10 opacity-100' : 'bg-purple-400/10 opacity-60'
+          }`}
       />
 
       {/* Barra superior de controles: Botón Compartir + Botón Tema (Sol / Luna Menguante) */}
@@ -165,11 +162,10 @@ export default function Bio() {
         {/* Botón Compartir Perfil */}
         <button
           onClick={handleShare}
-          className={`p-2.5 rounded-full backdrop-blur-xl border transition-all duration-300 active:scale-90 flex items-center justify-center cursor-pointer ${
-            isDark
-              ? 'bg-white/5 border-white/10 hover:border-cyan-400/50 hover:bg-white/10 text-gray-300 hover:text-white'
-              : 'bg-white/80 border-slate-200 hover:border-cyan-500/50 hover:bg-white text-slate-700 shadow-sm'
-          }`}
+          className={`p-2.5 rounded-full backdrop-blur-xl border transition-all duration-300 active:scale-90 flex items-center justify-center cursor-pointer ${isDark
+            ? 'bg-white/5 border-white/10 hover:border-cyan-400/50 hover:bg-white/10 text-gray-300 hover:text-white'
+            : 'bg-white/80 border-slate-200 hover:border-cyan-500/50 hover:bg-white text-slate-700 shadow-sm'
+            }`}
           title="Compartir perfil"
           aria-label="Compartir perfil"
         >
@@ -183,11 +179,10 @@ export default function Bio() {
         {/* Botón de Modo Oscuro / Claro con Sol y Luna en cuarto menguante (INTOCABLE) */}
         <button
           onClick={toggleTheme}
-          className={`relative p-2.5 rounded-full backdrop-blur-xl border transition-all duration-300 active:scale-90 flex items-center justify-center cursor-pointer group shadow-sm ${
-            isDark
-              ? 'bg-white/5 border-amber-400/30 hover:border-amber-400/60 hover:bg-amber-400/10 text-amber-400 shadow-[0_0_15px_rgba(251,191,36,0.15)]'
-              : 'bg-white/90 border-slate-200 hover:border-indigo-400 hover:bg-indigo-50 text-indigo-600 shadow-[0_4px_15px_rgba(99,102,241,0.12)]'
-          }`}
+          className={`relative p-2.5 rounded-full backdrop-blur-xl border transition-all duration-300 active:scale-90 flex items-center justify-center cursor-pointer group shadow-sm ${isDark
+            ? 'bg-white/5 border-amber-400/30 hover:border-amber-400/60 hover:bg-amber-400/10 text-amber-400 shadow-[0_0_15px_rgba(251,191,36,0.15)]'
+            : 'bg-white/90 border-slate-200 hover:border-indigo-400 hover:bg-indigo-50 text-indigo-600 shadow-[0_4px_15px_rgba(99,102,241,0.12)]'
+            }`}
           title={isDark ? 'Cambiar a modo Claro (Sol)' : 'Cambiar a modo Oscuro (Luna menguante)'}
           aria-label="Cambiar tema visual"
         >
@@ -223,21 +218,29 @@ export default function Bio() {
         {/* 2. VIDEO YOUTUBE SHORT 9:16 RECORTADO Y CENTRADO EN 4:5 (BUCLE AUTOMÁTICO) */}
         <section className="w-full">
           <div
-            className={`relative w-full aspect-[4/5] rounded-3xl overflow-hidden border shadow-2xl bg-black ${
-              isDark
-                ? 'border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.65)]'
-                : 'border-slate-200/90 shadow-[0_18px_40px_rgba(15,23,42,0.14)]'
-            }`}
+            style={{ paddingBottom: '125%' }}
+            className={`relative w-full h-0 rounded-3xl overflow-hidden border shadow-2xl bg-black ${isDark
+              ? 'border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.65)]'
+              : 'border-slate-200/90 shadow-[0_18px_40px_rgba(15,23,42,0.14)]'
+              }`}
           >
             {youtubeId ? (
               <>
-                {/* Recorte exacto: un video 9:16 dentro de 4:5 ocupa 142.22% de altura centrado verticalmente */}
+                {/* Recorte exacto: un video 9:16 dentro de 4:5 ocupa 142.25% de altura centrado (-21.125% arriba y abajo) */}
                 <iframe
                   ref={iframeRef}
                   src={`https://www.youtube.com/embed/${youtubeId}?autoplay=1&mute=1&loop=1&playlist=${youtubeId}&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1&enablejsapi=1`}
                   title="Guía rápida Nexus Tour 360°"
                   allow="autoplay; encrypted-media; picture-in-picture"
-                  className="absolute left-0 top-1/2 -translate-y-1/2 w-full h-[142.25%] pointer-events-none border-0"
+                  style={{
+                    position: 'absolute',
+                    top: '-21.125%',
+                    left: 0,
+                    width: '100%',
+                    height: '142.25%',
+                    border: 0,
+                    pointerEvents: 'none'
+                  }}
                 />
 
                 {/* Capa táctil sobre todo el video: 1er toque activa sonido desde 0:00; siguientes toques Pausan / Reanudan */}
@@ -248,10 +251,14 @@ export default function Bio() {
                     !hasActivatedAudio
                       ? 'Tocar el video para activar el sonido desde el inicio'
                       : isPaused
-                      ? 'Reanudar video'
-                      : 'Pausar video'
+                        ? 'Reanudar video'
+                        : 'Pausar video'
                   }
-                  className="absolute inset-0 z-20 w-full h-full flex items-center justify-center bg-transparent cursor-pointer focus:outline-none"
+                  className={`absolute inset-0 z-20 w-full h-full flex items-center justify-center cursor-pointer focus:outline-none transition-all duration-200 ${
+                    hasActivatedAudio && isPaused
+                      ? 'bg-black/55 backdrop-blur-md'
+                      : 'bg-transparent'
+                  }`}
                 >
                   {/* Aviso limpio solo antes del primer toque */}
                   {!hasActivatedAudio && (
@@ -297,17 +304,15 @@ export default function Bio() {
             style={{
               backgroundColor: isDark ? 'rgba(255, 255, 255, 0.06)' : 'rgba(255, 255, 255, 0.55)'
             }}
-            className={`w-full group rounded-2xl p-4 flex items-center justify-between border backdrop-blur-sm transition-all duration-300 active:scale-98 text-left ${
-              isDark
-                ? 'border-cyan-500/40 hover:border-cyan-400 hover:shadow-[0_0_25px_rgba(0,242,254,0.2)] text-white'
-                : 'border-cyan-500/35 hover:border-cyan-500 hover:bg-white/80 hover:shadow-md text-slate-900 shadow-[0_4px_20px_rgba(15,23,42,0.05)]'
-            }`}
+            className={`w-full group rounded-2xl p-4 flex items-center justify-between border backdrop-blur-sm transition-all duration-300 active:scale-98 text-left ${isDark
+              ? 'border-cyan-500/40 hover:border-cyan-400 hover:shadow-[0_0_25px_rgba(0,242,254,0.2)] text-white'
+              : 'border-cyan-500/35 hover:border-cyan-500 hover:bg-white/80 hover:shadow-md text-slate-900 shadow-[0_4px_20px_rgba(15,23,42,0.05)]'
+              }`}
           >
             <div className="flex items-center gap-3.5 min-w-0">
               <div
-                className={`w-11 h-11 rounded-xl flex items-center justify-center shrink-0 p-1.5 transition-transform duration-300 group-hover:scale-105 ${
-                  isDark ? 'bg-cyan-500/10 border border-cyan-500/25' : 'bg-cyan-50/80 border border-cyan-500/20 shadow-sm'
-                }`}
+                className={`w-11 h-11 rounded-xl flex items-center justify-center shrink-0 p-1.5 transition-transform duration-300 group-hover:scale-105 ${isDark ? 'bg-cyan-500/10 border border-cyan-500/25' : 'bg-cyan-50/80 border border-cyan-500/20 shadow-sm'
+                  }`}
               >
                 <img
                   src={`${baseUrl}logo3.2.webp`}
@@ -317,25 +322,22 @@ export default function Bio() {
               </div>
               <div className="truncate">
                 <span
-                  className={`text-[10px] font-mono uppercase tracking-wider block font-bold ${
-                    isDark ? 'text-cyan-400' : 'text-[#ea580c]'
-                  }`}
+                  className={`text-[10px] font-mono uppercase tracking-wider block font-bold ${isDark ? 'text-cyan-400' : 'text-[#ea580c]'
+                    }`}
                 >
                   Catálogo Web Interactivo
                 </span>
                 <span
-                  className={`text-sm sm:text-base font-black font-display block truncate ${
-                    isDark ? 'text-white' : 'text-slate-900'
-                  }`}
+                  className={`text-sm sm:text-base font-black font-display block truncate ${isDark ? 'text-white' : 'text-slate-900'
+                    }`}
                 >
                   Ver Propiedades y Terrenos 360°
                 </span>
               </div>
             </div>
             <ChevronRight
-              className={`w-5 h-5 shrink-0 group-hover:translate-x-1.5 transition-transform ${
-                isDark ? 'text-cyan-400' : 'text-slate-500 group-hover:text-slate-900'
-              }`}
+              className={`w-5 h-5 shrink-0 group-hover:translate-x-1.5 transition-transform ${isDark ? 'text-cyan-400' : 'text-slate-500 group-hover:text-slate-900'
+                }`}
             />
           </Link>
 
@@ -348,11 +350,10 @@ export default function Bio() {
             style={{
               backgroundColor: isDark ? 'rgba(255, 255, 255, 0.05)' : 'rgba(255, 255, 255, 0.45)'
             }}
-            className={`w-full group rounded-2xl p-4 flex items-center justify-between border backdrop-blur-sm transition-all duration-300 active:scale-98 text-left ${
-              isDark
-                ? 'border-white/15 hover:border-white/35 text-white'
-                : 'border-white/80 hover:border-slate-300 hover:bg-white/75 text-slate-900 shadow-[0_4px_20px_rgba(15,23,42,0.04)]'
-            }`}
+            className={`w-full group rounded-2xl p-4 flex items-center justify-between border backdrop-blur-sm transition-all duration-300 active:scale-98 text-left ${isDark
+              ? 'border-white/15 hover:border-white/35 text-white'
+              : 'border-white/80 hover:border-slate-300 hover:bg-white/75 text-slate-900 shadow-[0_4px_20px_rgba(15,23,42,0.04)]'
+              }`}
           >
             <div className="flex items-center gap-3.5 min-w-0">
               <div className="w-11 h-11 rounded-xl bg-black flex items-center justify-center text-white shrink-0 shadow-sm">
@@ -403,11 +404,10 @@ export default function Bio() {
         {/* 4. JUEGO INTERACTIVO DE LUCES DE LA CASA (ON / OFF ARRIBA Y ABAJO) */}
         <section className="w-full pt-1">
           <div
-            className={`relative w-full aspect-video rounded-3xl overflow-hidden border shadow-2xl bg-[#040712] select-none ${
-              isDark
-                ? 'border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.6)]'
-                : 'border-slate-200/90 shadow-[0_18px_40px_rgba(15,23,42,0.16)]'
-            }`}
+            className={`relative w-full aspect-video rounded-3xl overflow-hidden border shadow-2xl bg-[#040712] select-none ${isDark
+              ? 'border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.6)]'
+              : 'border-slate-200/90 shadow-[0_18px_40px_rgba(15,23,42,0.16)]'
+              }`}
           >
             {/* 4 capas superpuestas con transición suave de opacidad (sin parpadeos) */}
             {Object.entries(houseImages).map(([key, src]) => (
@@ -416,9 +416,8 @@ export default function Bio() {
                 src={src}
                 alt="Casa interactiva con control de iluminación"
                 decoding="async"
-                className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ease-in-out pointer-events-none ${
-                  activeHouseState === key ? 'opacity-100' : 'opacity-0'
-                }`}
+                className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ease-in-out pointer-events-none ${activeHouseState === key ? 'opacity-100' : 'opacity-0'
+                  }`}
               />
             ))}
 
@@ -428,11 +427,10 @@ export default function Bio() {
               onClick={() => setLuzArriba((prev) => !prev)}
               aria-pressed={luzArriba}
               aria-label="Encender o apagar luz del segundo piso"
-              className={`absolute top-[28%] right-4 sm:right-5 z-20 min-w-[66px] px-4 py-1.5 rounded-full backdrop-blur-md border font-display font-black text-xs tracking-widest uppercase transition-all duration-300 active:scale-90 cursor-pointer ${
-                luzArriba
-                  ? 'bg-amber-400/90 border-amber-200 text-slate-950 shadow-[0_0_22px_rgba(251,191,36,0.75)]'
-                  : 'bg-slate-950/65 border-white/25 text-white/85 hover:bg-slate-900/80 hover:border-white/45'
-              }`}
+              className={`absolute top-[28%] right-4 sm:right-5 z-20 min-w-[66px] px-4 py-1.5 rounded-full backdrop-blur-md border font-display font-black text-xs tracking-widest uppercase transition-all duration-300 active:scale-90 cursor-pointer ${luzArriba
+                ? 'bg-amber-400/90 border-amber-200 text-slate-950 shadow-[0_0_22px_rgba(251,191,36,0.75)]'
+                : 'bg-slate-950/65 border-white/25 text-white/85 hover:bg-slate-900/80 hover:border-white/45'
+                }`}
             >
               {luzArriba ? 'ON' : 'OFF'}
             </button>
@@ -443,11 +441,10 @@ export default function Bio() {
               onClick={() => setLuzAbajo((prev) => !prev)}
               aria-pressed={luzAbajo}
               aria-label="Encender o apagar luz del primer piso"
-              className={`absolute bottom-[24%] right-4 sm:right-5 z-20 min-w-[66px] px-4 py-1.5 rounded-full backdrop-blur-md border font-display font-black text-xs tracking-widest uppercase transition-all duration-300 active:scale-90 cursor-pointer ${
-                luzAbajo
-                  ? 'bg-amber-400/90 border-amber-200 text-slate-950 shadow-[0_0_22px_rgba(251,191,36,0.75)]'
-                  : 'bg-slate-950/65 border-white/25 text-white/85 hover:bg-slate-900/80 hover:border-white/45'
-              }`}
+              className={`absolute bottom-[24%] right-4 sm:right-5 z-20 min-w-[66px] px-4 py-1.5 rounded-full backdrop-blur-md border font-display font-black text-xs tracking-widest uppercase transition-all duration-300 active:scale-90 cursor-pointer ${luzAbajo
+                ? 'bg-amber-400/90 border-amber-200 text-slate-950 shadow-[0_0_22px_rgba(251,191,36,0.75)]'
+                : 'bg-slate-950/65 border-white/25 text-white/85 hover:bg-slate-900/80 hover:border-white/45'
+                }`}
             >
               {luzAbajo ? 'ON' : 'OFF'}
             </button>
@@ -461,9 +458,8 @@ export default function Bio() {
             onClick={(e) => openSocialApp(e, 'facebook')}
             target="_blank"
             rel="noopener noreferrer"
-            className={`w-10 h-10 rounded-full border backdrop-blur-md flex items-center justify-center transition-all duration-300 hover:-translate-y-0.5 hover:text-white hover:bg-[#1877f2] hover:border-[#1877f2] ${
-              isDark ? 'border-white/10 bg-white/[0.05] text-gray-300' : 'border-slate-200/80 bg-white/75 text-slate-700 shadow-sm'
-            }`}
+            className={`w-10 h-10 rounded-full border backdrop-blur-md flex items-center justify-center transition-all duration-300 hover:-translate-y-0.5 hover:text-white hover:bg-[#1877f2] hover:border-[#1877f2] ${isDark ? 'border-white/10 bg-white/[0.05] text-gray-300' : 'border-slate-200/80 bg-white/75 text-slate-700 shadow-sm'
+              }`}
             aria-label="Facebook"
             title="Facebook"
           >
@@ -476,9 +472,8 @@ export default function Bio() {
             onClick={(e) => openSocialApp(e, 'instagram')}
             target="_blank"
             rel="noopener noreferrer"
-            className={`w-10 h-10 rounded-full border backdrop-blur-md flex items-center justify-center transition-all duration-300 hover:-translate-y-0.5 hover:text-white hover:bg-gradient-to-tr hover:from-[#f9ce34] hover:via-[#ee2a7b] hover:to-[#6228d7] hover:border-[#ee2a7b] ${
-              isDark ? 'border-white/10 bg-white/[0.05] text-gray-300' : 'border-slate-200/80 bg-white/75 text-slate-700 shadow-sm'
-            }`}
+            className={`w-10 h-10 rounded-full border backdrop-blur-md flex items-center justify-center transition-all duration-300 hover:-translate-y-0.5 hover:text-white hover:bg-gradient-to-tr hover:from-[#f9ce34] hover:via-[#ee2a7b] hover:to-[#6228d7] hover:border-[#ee2a7b] ${isDark ? 'border-white/10 bg-white/[0.05] text-gray-300' : 'border-slate-200/80 bg-white/75 text-slate-700 shadow-sm'
+              }`}
             aria-label="Instagram"
             title="Instagram"
           >
@@ -491,9 +486,8 @@ export default function Bio() {
             onClick={(e) => openSocialApp(e, 'youtube')}
             target="_blank"
             rel="noopener noreferrer"
-            className={`w-10 h-10 rounded-full border backdrop-blur-md flex items-center justify-center transition-all duration-300 hover:-translate-y-0.5 hover:text-white hover:bg-[#ff0000] hover:border-[#ff0000] ${
-              isDark ? 'border-white/10 bg-white/[0.05] text-gray-300' : 'border-slate-200/80 bg-white/75 text-slate-700 shadow-sm'
-            }`}
+            className={`w-10 h-10 rounded-full border backdrop-blur-md flex items-center justify-center transition-all duration-300 hover:-translate-y-0.5 hover:text-white hover:bg-[#ff0000] hover:border-[#ff0000] ${isDark ? 'border-white/10 bg-white/[0.05] text-gray-300' : 'border-slate-200/80 bg-white/75 text-slate-700 shadow-sm'
+              }`}
             aria-label="YouTube"
             title="YouTube"
           >
