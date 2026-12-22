@@ -1294,6 +1294,7 @@ export default function TourEditorPage() {
   // Referencias para diferenciar click de drag
   const isDraggingHotspot = useRef(false);
   const dragIndex = useRef(null);
+  const dragStartClient = useRef({ x: 0, y: 0, moved: false });
   const dragVertexIndex = useRef({ hotspotIndex: null, vertexIndex: null });
 
   const activeScene = scenes[activeSceneKey] || { nombre: '', imagen: '', hotspots: [], heading: { x: 0, y: 0 }, norteMagnetico: 0, filtro: 'normal' };
@@ -1713,8 +1714,17 @@ export default function TourEditorPage() {
         return;
       }
 
-      // Caso 2: Arrastrar un punto interactivo tradicional
+      // Caso 2: Arrastrar un punto interactivo tradicional (requiere arrastre real >= 6px para evitar saltos por clic accidental)
       if (isDraggingHotspot.current && dragIndex.current !== null) {
+        if (!dragStartClient.current.moved) {
+          const dist = Math.hypot(
+            e.clientX - dragStartClient.current.x,
+            e.clientY - dragStartClient.current.y
+          );
+          if (dist < 6) return;
+          dragStartClient.current.moved = true;
+        }
+
         setScenes(prevScenes => {
           const currentScene = prevScenes[activeSceneKey];
           if (!currentScene || !currentScene.hotspots) return prevScenes;
@@ -1749,9 +1759,12 @@ export default function TourEditorPage() {
       setIsDragging(false);
     }
     if (isDraggingHotspot.current) {
-      saveToLocal(scenes);
+      if (dragStartClient.current.moved) {
+        saveToLocal(scenes);
+      }
       isDraggingHotspot.current = false;
       dragIndex.current = null;
+      dragStartClient.current = { x: 0, y: 0, moved: false };
       setIsDragging(false);
     }
   };
@@ -2470,22 +2483,25 @@ export default function TourEditorPage() {
                         distanceFactor={distFactor}
                         transform={isTransform}
                         zIndexRange={[50, 0]}
+                        style={{ pointerEvents: hs.fijo ? 'none' : 'auto' }}
                       >
                         <div 
                           onPointerDown={(e) => {
+                            if (hs.fijo) return;
                             e.stopPropagation();
                             setActiveHotspotIndex(index);
                             setActiveTab('elementos');
                             setHoveredLoteIndex(hoveredLoteIndex === index ? null : index);
-                            if (hs.fijo) return;
                             isDraggingHotspot.current = true;
                             dragIndex.current = index;
+                            dragStartClient.current = { x: e.clientX, y: e.clientY, moved: false };
                             setIsDragging(true);
                           }}
-                          onMouseEnter={() => setHoveredLoteIndex(index)}
-                          onMouseLeave={() => setHoveredLoteIndex(null)}
-                          onContextMenu={(e) => handleContextMenu(e, index)}
+                          onMouseEnter={() => { if (!hs.fijo) setHoveredLoteIndex(index); }}
+                          onMouseLeave={() => { if (!hs.fijo) setHoveredLoteIndex(null); }}
+                          onContextMenu={(e) => { if (!hs.fijo) handleContextMenu(e, index); }}
                           onDoubleClick={(e) => {
+                            if (hs.fijo) return;
                             e.stopPropagation();
                             if (itemTipo === 'hotspot') {
                               if (hs.destino && hs.destino !== '_self') {
@@ -2495,9 +2511,9 @@ export default function TourEditorPage() {
                             }
                           }}
                           className={`group flex items-center justify-center select-none ${
-                            hs.fijo ? 'cursor-not-allowed' : 'cursor-grab active:cursor-grabbing'
+                            hs.fijo ? 'pointer-events-none' : 'pointer-events-auto cursor-grab active:cursor-grabbing'
                           }`}
-                          style={wrapperStyle}
+                          style={{ ...wrapperStyle, pointerEvents: hs.fijo ? 'none' : 'auto' }}
                         >
                           {itemTipo === 'hotspot' && (
                             <>

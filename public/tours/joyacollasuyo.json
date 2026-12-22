@@ -100,30 +100,6 @@
         "fontSize": 14
       },
       {
-        "tipo": "hotspot",
-        "posicion": [
-          19.95,
-          -1.23,
-          0.67
-        ],
-        "destino": "1796875716283_dji_20261207102633_0012_d_5583",
-        "texto": "FINAL DEL PROYECTO",
-        "opacidad": 1,
-        "escala": 0.9,
-        "icono": "Camera",
-        "color": "#54c10b",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": false,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Poppins",
-        "fontSize": 14
-      },
-      {
         "tipo": "texto",
         "posicion": [
           -0.18,
@@ -311,31 +287,6 @@
         "mostrarTextoSiempre": true,
         "fuente": "Montserrat",
         "fontSize": 35,
-        "fondoTransparente": true,
-        "volumen3D": 4
-      },
-      {
-        "tipo": "texto",
-        "posicion": [
-          -19.78,
-          1.07,
-          -2.76
-        ],
-        "texto": "SALIDA A CUSCO",
-        "colorTexto": "#ffffff",
-        "colorFondo": "#0f172a",
-        "opacidad": 0.9,
-        "escala": 1,
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": true,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Montserrat",
-        "fontSize": 42,
         "fondoTransparente": true,
         "volumen3D": 4
       },
@@ -685,30 +636,6 @@
       {
         "tipo": "hotspot",
         "posicion": [
-          -10.26,
-          0.07,
-          17.17
-        ],
-        "destino": "1796875716283_dji_20261207102633_0012_d_5583",
-        "texto": "FINAL DEL PROYECTO",
-        "opacidad": 1,
-        "escala": 0.7,
-        "icono": "Camera",
-        "color": "#48ca02",
-        "inclinacion": 0,
-        "posicionTipo": "2d",
-        "escalaZoom": false,
-        "sombra": true,
-        "fijo": false,
-        "negrita": false,
-        "cursiva": false,
-        "mostrarTextoSiempre": true,
-        "fuente": "Poppins",
-        "fontSize": 16
-      },
-      {
-        "tipo": "hotspot",
-        "posicion": [
           -10.7,
           3.7,
           16.49
@@ -733,9 +660,9 @@
       {
         "tipo": "texto",
         "posicion": [
-          5.79,
-          -19.14,
-          -0.49
+          8.13,
+          -18.24,
+          -1.17
         ],
         "texto": "CARRETERA JULIACA - ESQUEN TARIACHI  \"CONCRETO\"",
         "colorTexto": "#ffffff",
@@ -782,9 +709,9 @@
       {
         "tipo": "texto",
         "posicion": [
-          -6.57,
-          -9.78,
-          16.16
+          -6.73,
+          -9.93,
+          16.01
         ],
         "texto": "JIRON PARIHUANA",
         "colorTexto": "#ffffff",
@@ -4789,7 +4716,7 @@
         "lote": "8",
         "estado": "Disponible",
         "precio": "$ 27,000",
-        "area": "100.49 m²",
+        "area": "114.95 m²",
         "fijo": false
       },
       {
@@ -4861,7 +4788,7 @@
         "lote": "6",
         "estado": "Disponible",
         "precio": "$ 27,000",
-        "area": "119.14 m²",
+        "area": "103.91 m²",
         "fijo": false
       },
       {
@@ -4897,7 +4824,7 @@
         "lote": "5",
         "estado": "Disponible",
         "precio": "$ 37,500",
-        "area": "108.87 m²",
+        "area": "107.20 m²",
         "fijo": false
       },
       {
@@ -4933,7 +4860,7 @@
         "lote": "4",
         "estado": "Disponible",
         "precio": "$ 32,500",
-        "area": "98.63 m²",
+        "area": "107.20 m²",
         "fijo": false
       },
       {
@@ -4969,7 +4896,7 @@
         "lote": "3",
         "estado": "Disponible",
         "precio": "$ 32,500",
-        "area": "103.91 m²",
+        "area": "107.20 m²",
         "fijo": false
       },
       {
@@ -5005,7 +4932,7 @@
         "lote": "2",
         "estado": "Disponible",
         "precio": "$ 32,500",
-        "area": "104.41 m²",
+        "area": "107.20 m²",
         "fijo": false
       },
       {
@@ -5041,7 +4968,7 @@
         "lote": "1",
         "estado": "Vendido",
         "precio": "$ 37,500",
-        "area": "114.95 m²",
+        "area": "107.20 m²",
         "fijo": false
       },
       {
@@ -5077,7 +5004,7 @@
         "lote": "11",
         "estado": "Disponible",
         "precio": "$ 25,500",
-        "area": "74.30 m²",
+        "area": "103.70 m²",
         "fijo": false
       },
       {
@@ -5154,7 +5081,7 @@
         "lote": "9",
         "estado": "Disponible",
         "precio": "$ 20,000",
-        "area": "103.70 m²",
+        "area": "74.30 m²",
         "fijo": false,
         "mostrarEtiqueta": true
       },
@@ -6178,7 +6105,7 @@
         "lote": "6",
         "estado": "Disponible",
         "precio": "$ 27,000",
-        "area": "119.14 m²",
+        "area": "103.91 m²",
         "fijo": false
       },
       {
@@ -6250,7 +6177,7 @@
         "lote": "8",
         "estado": "Disponible",
         "precio": "$ 27,000",
-        "area": "100.49 m²",
+        "area": "114.95 m²",
         "fijo": false
       },
       {
@@ -6322,7 +6249,7 @@
         "lote": "9",
         "estado": "Disponible",
         "precio": "$ 20,000",
-        "area": "103.70 m²",
+        "area": "74.30 m²",
         "fijo": false
       },
       {
