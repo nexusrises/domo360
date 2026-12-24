@@ -63,7 +63,7 @@ export default function Propiedades() {
   ];
 
   useEffect(() => {
-    document.title = "Catálogo de Propiedades en Juliaca y Puno | Casas, Terrenos y Recorridos 360° | Nexus Tour 360°";
+    document.title = "Propiedades en Venta en Juliaca, San Román: Terrenos, Lotes, Lotizaciones y Casas | Nexus Tour 360°";
     fetchLotesFromSheets().catch((err) => {
       console.warn("Fallo al precargar lotes desde Google Sheets:", err);
     });
@@ -119,7 +119,7 @@ export default function Propiedades() {
             style={{ textWrap: 'pretty' }}
             className="text-slate-600 text-sm md:text-base max-w-2xl leading-relaxed mb-6 font-medium"
           >
-            Explora casas, departamentos, terrenos solares y locales en Juliaca, Puno y el sur del Perú con recorridos virtuales y asesoría jurídica Sunarp garantizada.
+            Explora lotizaciones, lotes en venta, terrenos solares, casas y departamentos en Juliaca, San Román y Puno con recorridos virtuales 360° y documentación verificada.
           </p>
         </div>
       </header>

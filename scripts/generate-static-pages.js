@@ -32,9 +32,13 @@ function escapeHtml(str = '') {
 }
 
 function toAbsoluteImage(imgPath) {
-  if (!imgPath) return `${SITE_URL}/tour/joyacollasuyo/1796163048110_DJI_20261201105134_0015_D.webp`
+  if (!imgPath) return `${SITE_URL}/og/home.jpg`
   if (imgPath.startsWith('http')) return imgPath
   return `${SITE_URL}${imgPath.startsWith('/') ? '' : '/'}${imgPath}`
+}
+
+function toSeoImageUrl(slug) {
+  return `${SITE_URL}/og/${slug || 'home'}.jpg`
 }
 
 function parsePriceInfo(precioStr = '') {
@@ -85,13 +89,13 @@ function renderShell(innerMainHtml) {
 
 function renderPropertyCardHtml(prop, idx = 1) {
   const propUrl = `${SITE_URL}/${prop.slug}/`
-  const imgUrl = toAbsoluteImage(prop.portada)
-  const altText = `${prop.titulo} - ${prop.ubicacion || 'Juliaca, Puno'}`
+  const imgUrl = toSeoImageUrl(prop.slug)
+  const altText = `${prop.titulo} - ${prop.ubicacion || 'Juliaca, San Román, Puno'}`
   const loadingAttr = idx === 0 ? 'eager' : 'lazy'
   return `
             <article style="margin-bottom:1.5rem;padding:1rem;border:1px solid #e2e8f0;border-radius:0.75rem;background:#ffffff;">
               <a href="${propUrl}">
-                <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(altText)}" style="max-width:100%;height:auto;border-radius:0.5rem;margin-bottom:0.75rem;" loading="${loadingAttr}" />
+                <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(altText)}" width="1200" height="630" style="max-width:100%;height:auto;border-radius:0.5rem;margin-bottom:0.75rem;" loading="${loadingAttr}" />
               </a>
               <h3><a href="${propUrl}">${escapeHtml(prop.titulo)}</a></h3>
               <p>
@@ -123,7 +127,7 @@ function buildItemListSchema(listUrl, listName) {
           '@type': 'RealEstateListing',
           name: prop.titulo,
           url: `${SITE_URL}/${prop.slug}/`,
-          image: toAbsoluteImage(prop.portada),
+          image: toSeoImageUrl(prop.slug),
           description: prop.descripcionCorta || prop.titulo,
           ...(numeric > 0
             ? {
@@ -167,7 +171,7 @@ function buildPropertyDetailSchema(prop) {
     '@id': `${propUrl}#listing`,
     name: prop.titulo,
     url: propUrl,
-    image: [toAbsoluteImage(prop.portada)],
+    image: [toSeoImageUrl(prop.slug)],
     description: prop.descripcionCorta || prop.descripcionCompleta || prop.titulo,
     ...(numeric > 0
       ? {
@@ -257,18 +261,18 @@ function renderFaqSectionHtml(faqs) {
 function buildHomeBodyHtml() {
   const cardsHtml = propiedadesActivas.map(renderPropertyCardHtml).join('\n')
   return renderShell(`
-          <h1>Terrenos y Casas en Venta en Juliaca con Tour 360°</h1>
-          <p>Bienvenido a <strong>Nexus Tour 360°</strong>, el portal inmobiliario interactivo de <strong>Juliaca y Puno</strong>. Recorre terrenos urbanos, lotes en preventa y casas comerciales desde tu celular o PC con tecnología de recorridos virtuales 360°, vuelos de dron y revisión transparente de documentos en <strong>SUNARP</strong> y Escritura Pública Notarial.</p>
+          <h1>Propiedades, Terrenos, Lotes y Casas en Venta en Juliaca, San Román con Tour 360°</h1>
+          <p>Bienvenido a <strong>Nexus Tour 360°</strong>, el portal inmobiliario interactivo de <strong>Juliaca, San Román y Puno</strong>. Recorre propiedades, lotizaciones, lotes en venta y preventa, terrenos urbanos, casas comerciales y departamentos desde tu celular o PC con recorridos virtuales 360°, vuelos de dron y revisión transparente de documentos en <strong>SUNARP</strong> y Escritura Pública Notarial.</p>
 
           <section style="margin-top:2rem;">
-            <h2>Propiedades Disponibles en Venta en Juliaca</h2>
+            <h2>Propiedades, Lotizaciones, Lotes y Casas en Venta en Juliaca, San Román</h2>
             ${cardsHtml}
-            <p><a href="${SITE_URL}/propiedades/">Explorar todo el catálogo de propiedades en Juliaca y Puno</a></p>
+            <p><a href="${SITE_URL}/propiedades/">Explorar todo el catálogo de propiedades, lotizaciones, terrenos y casas en Juliaca, San Román y Puno</a></p>
           </section>
 
           <section style="margin-top:2rem;">
-            <h2>Zonas de Cobertura Inmobiliaria en Juliaca</h2>
-            <p>Contamos con opciones verificadas en los sectores de mayor demanda y valorización de Juliaca: <strong>Alto Rinconada</strong> (Colegio de Ingenieros), <strong>Urb. Taparachi</strong>, <strong>Sector La Capilla</strong>, <strong>Sector Collasuyo</strong>, <strong>Autopista Salida a Puno</strong> y <strong>Urb. Canto Rey - Chullunquiani</strong>.</p>
+            <h2>Zonas de Cobertura Inmobiliaria en Juliaca y San Román</h2>
+            <p>Contamos con lotes, lotizaciones, terrenos y casas verificadas en los sectores de mayor demanda y valorización de Juliaca y San Román: <strong>Alto Rinconada</strong> (Colegio de Ingenieros), <strong>Urb. Taparachi</strong>, <strong>Sector La Capilla</strong>, <strong>Sector Collasuyo</strong>, <strong>Autopista Salida a Puno</strong> (Residencial Nueva España), <strong>Salida a Cusco</strong> (Habilitación Urbana San Luis) y <strong>Urb. Canto Rey - Chullunquiani</strong>.</p>
           </section>
 
           <section style="margin-top:2rem;">
@@ -285,10 +289,10 @@ function buildHomeBodyHtml() {
 function buildCatalogoBodyHtml() {
   const cardsHtml = propiedadesActivas.map(renderPropertyCardHtml).join('\n')
   return renderShell(`
-          <h1>Catálogo de Terrenos, Lotes y Casas en Venta en Juliaca y Puno</h1>
-          <p>Explora nuestra cartera actualizada de terrenos solares, proyectos de lotización en preventa y casas comerciales en Juliaca. Todas las propiedades incluyen recorrido virtual 360° interactivo, ubicación exacta en Google Maps y detalle transparente de servicios y documentación legal.</p>
+          <h1>Propiedades en Venta en Juliaca, San Román: Terrenos, Lotes, Lotizaciones y Casas</h1>
+          <p>Explora nuestra cartera actualizada de propiedades e inmuebles en venta en Juliaca, San Román y Puno: lotizaciones y habilitaciones urbanas, lotes económicos y en preventa, terrenos solares, casas comerciales y departamentos. Todas las propiedades incluyen recorrido virtual 360° interactivo, ubicación exacta en Google Maps y detalle transparente de servicios y documentación legal.</p>
           <section style="margin-top:1.5rem;">
-            <h2>Listado de Inmuebles Verificados (${propiedadesActivas.length} opciones activas)</h2>
+            <h2>Listado de Lotizaciones, Lotes, Terrenos y Casas Verificadas (${propiedadesActivas.length} opciones activas)</h2>
             ${cardsHtml}
           </section>
           ${renderFaqSectionHtml(buyerFaqs)}`)
@@ -324,7 +328,7 @@ function buildPropertyBodyHtml(prop) {
               ${prop.medidas ? `<li><strong>Medidas perimétricas:</strong> ${escapeHtml(prop.medidas)}</li>` : ''}
               <li><strong>Tour Virtual 360°:</strong> Disponible en esta página</li>
             </ul>
-            <img src="${escapeHtml(toAbsoluteImage(prop.portada))}" alt="${escapeHtml(prop.titulo)} - ${escapeHtml(prop.ubicacion || 'Juliaca')}" style="max-width:100%;height:auto;border-radius:0.75rem;margin:1rem 0;" loading="eager" />
+            <img src="${escapeHtml(toSeoImageUrl(prop.slug))}" alt="${escapeHtml(prop.titulo)} - ${escapeHtml(prop.ubicacion || 'Juliaca, San Román')}" width="1200" height="630" style="max-width:100%;height:auto;border-radius:0.75rem;margin:1rem 0;" loading="eager" />
             <section style="margin-top:1.5rem;">
               <h2>Descripción Completa del Inmueble</h2>
               ${paragraphs}
@@ -427,13 +431,13 @@ const homeOgUrl = await generateOgJpg(DEFAULT_HOME_PORTADA, 'home')
 
 // 1. Enriquecer la portada principal dist/index.html
 const homeHtml = injectSeoIntoHtml(baseHtml, {
-  title: 'Terrenos y Casas en Venta en Juliaca con Tour 360° | Nexus Tour 360°',
-  description: 'Compra terrenos, lotes en preventa y casas en Juliaca con recorridos virtuales 360°, vistas con dron y documentos verificados en SUNARP. ¡Explora hoy!',
+  title: 'Propiedades, Terrenos, Lotes y Casas en Venta en Juliaca, San Román | Nexus Tour 360°',
+  description: 'Compra propiedades, terrenos, lotizaciones, lotes en venta y preventa, casas y departamentos en Juliaca, San Román y Puno con recorridos virtuales 360°, dron y documentos verificados en SUNARP.',
   canonicalUrl: `${SITE_URL}/`,
   imageUrl: homeOgUrl,
   bodyHtml: buildHomeBodyHtml(),
   extraSchemas: [
-    buildItemListSchema(`${SITE_URL}/`, 'Terrenos y Casas Destacadas en Venta en Juliaca'),
+    buildItemListSchema(`${SITE_URL}/`, 'Propiedades, Lotizaciones, Lotes, Terrenos y Casas en Venta en Juliaca, San Román'),
     buildFaqSchema(buyerFaqs)
   ]
 })
@@ -444,24 +448,24 @@ console.log('  ✓ Enriquecido: dist/index.html (Portada con catálogo HTML + Sc
 const routes = [
   {
     path: 'propiedades',
-    title: 'Catálogo de Terrenos y Casas en Venta en Juliaca y Puno | Nexus Tour 360°',
-    description: 'Explora lotes en preventa, terrenos solares y casas comerciales en venta en Juliaca con tour virtual 360°, precios actualizados y documentación verificada.',
+    title: 'Propiedades en Venta en Juliaca, San Román: Terrenos, Lotes, Lotizaciones y Casas | Nexus Tour 360°',
+    description: 'Explora propiedades e inmuebles en venta en Juliaca, San Román y Puno: lotizaciones, lotes económicos y en preventa, terrenos solares, casas y departamentos con tour virtual 360°.',
     image: DEFAULT_HOME_PORTADA,
     bodyHtml: buildCatalogoBodyHtml(),
     extraSchemas: [
       {
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
-        name: 'Catálogo de Terrenos y Casas en Venta en Juliaca y Puno',
+        name: 'Propiedades en Venta en Juliaca, San Román: Terrenos, Lotes, Lotizaciones y Casas',
         url: `${SITE_URL}/propiedades/`,
         primaryImageOfPage: {
           '@type': 'ImageObject',
-          url: homeOgUrl,
+          url: toSeoImageUrl('propiedades'),
           width: 1200,
           height: 630
         }
       },
-      buildItemListSchema(`${SITE_URL}/propiedades/`, 'Catálogo de Propiedades en Venta en Juliaca y Puno'),
+      buildItemListSchema(`${SITE_URL}/propiedades/`, 'Catálogo de Propiedades, Lotizaciones, Lotes, Terrenos y Casas en Juliaca, San Román'),
       buildFaqSchema(buyerFaqs)
     ],
     priority: '0.95',
@@ -576,7 +580,7 @@ for (const route of routes) {
   console.log(`  ✓ Creado: dist/${route.path}/index.html`)
 }
 
-// 4. Generar sitemap.xml sincronizado automáticamente con rutas activas e imágenes oficiales
+// 4. Generar sitemap.xml sincronizado automáticamente con rutas activas e imágenes oficiales (nombres SEO limpios en /og/)
 const today = new Date().toISOString().split('T')[0]
 const sitemapEntries = [
   {
@@ -584,15 +588,15 @@ const sitemapEntries = [
     lastmod: today,
     changefreq: 'daily',
     priority: '1.0',
-    image: toAbsoluteImage('/tour/joyacollasuyo/1796163048110_DJI_20261201105134_0015_D.webp'),
-    imageTitle: 'Terrenos y Casas en Venta en Juliaca con Tour 360° - Nexus Tour 360°'
+    image: toSeoImageUrl('home'),
+    imageTitle: 'Propiedades, Terrenos y Casas en Venta en Juliaca, San Román - Nexus Tour 360°'
   },
   ...routes.map((r) => ({
     loc: `${SITE_URL}/${r.path}/`,
     lastmod: today,
     changefreq: r.changefreq || 'weekly',
     priority: r.priority || '0.85',
-    image: r.image ? toAbsoluteImage(r.image) : null,
+    image: r.image ? toSeoImageUrl(r.path) : null,
     imageTitle: r.image ? r.title : null
   }))
 ]

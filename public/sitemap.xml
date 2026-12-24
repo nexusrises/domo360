@@ -3,145 +3,145 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nexusdomo360.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/joyacollasuyo/1796163048110_DJI_20261201105134_0015_D.webp</image:loc>
-      <image:title>Terrenos y Casas en Venta en Juliaca con Tour 360° - Nexus Tour 360°</image:title>
+      <image:loc>https://nexusdomo360.com/og/home.jpg</image:loc>
+      <image:title>Propiedades, Terrenos y Casas en Venta en Juliaca, San Román - Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/propiedades/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/joyacollasuyo/1796163048110_DJI_20261201105134_0015_D.webp</image:loc>
-      <image:title>Catálogo de Terrenos y Casas en Venta en Juliaca y Puno | Nexus Tour 360°</image:title>
+      <image:loc>https://nexusdomo360.com/og/propiedades.jpg</image:loc>
+      <image:title>Propiedades en Venta en Juliaca, San Román: Terrenos, Lotes, Lotizaciones y Casas | Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/servicios-360/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://nexusdomo360.com/vende-tu-propiedad/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://nexusdomo360.com/contacto/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://nexusdomo360.com/bio/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://nexusdomo360.com/residencial-joya-de-collasuyo-juliaca/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/joyacollasuyo/1796163048110_DJI_20261201105134_0015_D.webp</image:loc>
+      <image:loc>https://nexusdomo360.com/og/residencial-joya-de-collasuyo-juliaca.jpg</image:loc>
       <image:title>Residencial La Joya de Collasuyo: Lotes en Preventa en Juliaca ($25,000) | Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/alto-rinconada-juliaca/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/altorinconada/1796819591226_portada_2.webp</image:loc>
+      <image:loc>https://nexusdomo360.com/og/alto-rinconada-juliaca.jpg</image:loc>
       <image:title>Terreno Panorámico en ALTO RINCONADA (A ½ cdra. del Colegio de Ingenieros) en Juliaca ($55,000) | Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/terreno-de-810m-taparachi-juliaca/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/taparachi-810/1796908972399_portada_1.webp</image:loc>
+      <image:loc>https://nexusdomo360.com/og/terreno-de-810m-taparachi-juliaca.jpg</image:loc>
       <image:title>Terreno Comercial Doble Esquina en Urb. Taparachi: 810 m² Cercado en Juliaca ($310,000) | Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/terreno-solar-la-capilla/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/capilla2/1794370725701_20261105_104624.webp</image:loc>
+      <image:loc>https://nexusdomo360.com/og/terreno-solar-la-capilla.jpg</image:loc>
       <image:title>Terreno Solar en La Capilla (Atrás del Cementerio) en Juliaca (S/. 105,000) | Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/lotes-nueva-espana-linea-33-salida-puno/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/final33/portada.jpg</image:loc>
-      <image:title>7 Lotes en Venta: Final Línea 33 - Urb. Nueva España (Salida Puno) en Juliaca (S/. 25,000) | Nexus Tour 360°</image:title>
+      <image:loc>https://nexusdomo360.com/og/lotes-nueva-espana-linea-33-salida-puno.jpg</image:loc>
+      <image:title>Lotes en Venta en Residencial Nueva España, Juliaca (Salida Puno) desde S/. 25,000 | Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/terreno-canto-rey-upeu-chullunquiani-juliaca/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/upeu_terre_1/1794534602093_portada.webp</image:loc>
+      <image:loc>https://nexusdomo360.com/og/terreno-canto-rey-upeu-chullunquiani-juliaca.jpg</image:loc>
       <image:title>Terreno en Urb. Canto Rey: 160 m² - Cerca a UPeU Chullunquiani (Línea 39) en Juliaca (S/. 75,000) | Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/terreno-solar-la-capilla-160m/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/capilla1/1794952860232_20261105_111514.webp</image:loc>
+      <image:loc>https://nexusdomo360.com/og/terreno-solar-la-capilla-160m.jpg</image:loc>
       <image:title>Terreno Solar en La Capilla: 160 m² (A espaldas del Cementerio) en Juliaca ($38,000) | Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/casa-autopista-salida-puno/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/casasalidapuno/portadacasa1.webp</image:loc>
+      <image:loc>https://nexusdomo360.com/og/casa-autopista-salida-puno.jpg</image:loc>
       <image:title>Casa En La Misma Autopista Salida Puno en Juliaca ($179,000) | Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/lotes-san-luis-salida-cusco/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/proyectocusco/1797306192112_DJI_20261214115501_0011_D.webp</image:loc>
+      <image:loc>https://nexusdomo360.com/og/lotes-san-luis-salida-cusco.jpg</image:loc>
       <image:title>Habilitación Urbana San Luis: Lotes de 200 m² en Salida al Cusco en Juliaca (S/. 46,000) | Nexus Tour 360°</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nexusdomo360.com/terreno-oliveros-taparachi-juliaca/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://nexusdomo360.com/tour/maraon/portada_card.webp</image:loc>
+      <image:loc>https://nexusdomo360.com/og/terreno-oliveros-taparachi-juliaca.jpg</image:loc>
       <image:title>Terreno Oliveros - Taparachi: 1,110 m² Cercado con Muros Sólidos en Juliaca ($220,000) | Nexus Tour 360°</image:title>
     </image:image>
   </url>

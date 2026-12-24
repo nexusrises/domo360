@@ -60,7 +60,7 @@ export default function Home() {
   const [isFading, setIsFading] = useState(false);
 
   useEffect(() => {
-    document.title = "Terrenos y Casas en Venta en Juliaca con Tour 360° | Nexus Tour 360°";
+    document.title = "Propiedades, Terrenos, Lotes y Casas en Venta en Juliaca, San Román | Nexus Tour 360°";
     localStorage.setItem('domo360_theme', 'light');
     window.dispatchEvent(new CustomEvent('theme-change', { detail: 'light' }));
   }, []);
